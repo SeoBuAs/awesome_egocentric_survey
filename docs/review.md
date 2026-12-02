@@ -5,6 +5,12 @@
 
 | 발견일 | arXiv | 제목 | 잠정 축 | 출간 상태 | 게재처 | 상태 | 메모 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-03 | [2612.02329](https://arxiv.org/abs/2612.02329) | PhysGenHOI: Physics-Conditioned Hand--Object Interaction Video Generation | 6, 8 | 프리프린트 | — | 대기 | 초록 확인 · 물리 프로그램을 생성·시뮬레이션 검증하고 손 동작을 검색·맞춤해 만든 PhysState로 사전학습 영상 모델을 조건화하는 손-물체 영상 생성. 에고 명시 없음 |
+| 2026-12-03 | [2612.02003](https://arxiv.org/abs/2612.02003) | RIVEN: Reaction Intent Vector and Evidence Network for Egocentric Reaction Motion Generation | 6, 2 | 프리프린트 | — | 대기 | 초록 확인 · 반응 직전에 끝나는 실제 1인칭 영상에서 착용자의 3D 전신 반응 동작을 생성. EgoReReal(영상-텍스트-동작 2,280쌍)과 VLM 은닉 상태 기반 조건 경로 제안 |
+| 2026-12-03 | [2612.01632](https://arxiv.org/abs/2612.01632) | Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data | 5, 8 | 프리프린트 | — | 대기 | 초록 확인 · 1인칭·3인칭 사람 영상을 복원 대신 과제 수준으로 재연: 코딩 에이전트가 과제 명세를 쓰고 물리 정렬 컴파일러가 검증된 전신 덱스터러스 동작으로 합성·렌더. 에고에서 몸이 안 보이는 문제를 우회 |
+| 2026-12-03 | [2612.01461](https://arxiv.org/abs/2612.01461) | EgoSOS: Benchmarking Streaming Off-Screen Sound Understanding for Proactive Egocentric Assistants | 10 | 프리프린트 | — | 대기 | 초록 확인 · Ego4D·EPIC-KITCHENS 380클립에서 화면 밖 소리 인지와 선제 알림 여부를 같은 음원으로 평가하는 스트리밍 벤치(2,249문항). 3D 없음 |
+| 2026-12-03 | [2612.01173](https://arxiv.org/abs/2612.01173) | RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video | 7, 4 | 프리프린트 | — | 대기 | 초록 확인 · HD-EPIC 기반, 과거 사용 사건과 물체 인스턴스·최근 놓인 장소·현재 시점에서의 방향을 잇는 물체 메모리 벤치(5,669문항). 물체 이동 후 장소 추적 13~34점 하락 |
+| 2026-12-03 | [2612.00853](https://arxiv.org/abs/2612.00853) | GROW: A Diagnostic Egocentric VideoQA Benchmark for Orchard Decision Reasoning | 10 | 프리프린트 | — | 대기 | 초록 확인 · 과수원 작업 에고 영상 약 10시간(작물 8종·작업 17종)과 전문가 설명으로 만든 농업 의사결정 VideoQA 벤치. 3D 없음 |
 | 2026-12-02 | [2611.41402](https://arxiv.org/abs/2611.41402) | Always-On, But Worth It? How Older Adults Use a Wearable AI Memory Agent in Daily Life | 10 | 채택 | IUI 2027 | 대기 | 초록 확인 · 오디오 기반 상시 웨어러블 기억 에이전트 Memoro 2를 고령자 10명에게 10일 배치한 사용 연구. 영상·3D 없음 |
 | 2026-12-02 | [2611.41056](https://arxiv.org/abs/2611.41056) | Dexify: Dexterous Hand-Object Retargeting Made Easy with a Differentiable World Model | 5, 2 | 프리프린트 | — | 대기 | 초록 확인 · 에고 영상 등에서 얻은 사람 손-물체 상호작용을 미분 가능 월드 모델로 역전파 학습한 단일 정책이 시뮬레이션에서 물리적으로 가능한 로봇손 궤적으로 변환. 37시간·물체 3,406개 |
 | 2026-12-02 | [2611.40739](https://arxiv.org/abs/2611.40739) | GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos | 5, 6 | 프리프린트 | — | 대기 | 초록 확인 · 사람 팔 동작과 리타깃 손 동작을 로봇 호환 행동 공간으로 표현해 대규모 에고 영상과 로봇 시연을 함께 쓰는 덱스터러스 월드-행동 모델 |
