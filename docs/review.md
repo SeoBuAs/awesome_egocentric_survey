@@ -5,6 +5,10 @@
 
 | 발견일 | arXiv | 제목 | 잠정 축 | 출간 상태 | 게재처 | 상태 | 메모 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-04 | [2612.03792](https://arxiv.org/abs/2612.03792) | Adaptive Query-Conditional Fusion for Egocentric Natural Language Query Grounding | 10, 2 | 프리프린트 | — | 대기 | 초록 확인 · Ego4D NLQ에서 손 궤적을 보조 모달리티로 추가하고 질의 내용에 따라 가중하는 Query-Conditional Fusion. 3D 없음 |
+| 2026-12-04 | [2612.03463](https://arxiv.org/abs/2612.03463) | A dataset of hand and head kinematics, eye-tracking, and task progress during tea preparation in VR | 9, 2 | 프리프린트 | — | 대기 | 초록 확인 · VR 차 만들기 과제 45명의 손·머리·시선·과제 진행 동기 데이터셋 TEAPOT, 물체-손·물체-시선 상호작용 라벨. 잡기 의도 예측에 시선·과제 상태가 도움 |
+| 2026-12-04 | [2612.03175](https://arxiv.org/abs/2612.03175) | Vistral: Streaming Egocentric Video Generation Grounded in Exocentric 3D | 6, 3 | 프리프린트 | — | 대기 | 초록 확인 · 동시 3인칭 영상을 3D 점군으로 한 번 올려 목표 에고 궤적 시점으로 청크별 렌더, 고정 자기회귀 비디오 확산 모델의 히스토리에 주입해 장기 exo→ego 스트리밍 생성의 드리프트 억제 |
+| 2026-12-04 | [2612.03019](https://arxiv.org/abs/2612.03019) | RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos | 5, 6 | 프리프린트 | — | 대기 | 초록 확인 · 관측·행동·접촉을 몸체 공통 표현으로 묶어 사람 에고 상호작용만으로 사전학습 비디오 확산 모델을 후학습, 그리퍼·덱스터러스 손·휴머노이드의 행동 결과와 접촉을 로봇별 파라미터 없이 예측 |
 | 2026-12-03 | [2612.02329](https://arxiv.org/abs/2612.02329) | PhysGenHOI: Physics-Conditioned Hand--Object Interaction Video Generation | 6, 8 | 프리프린트 | — | 대기 | 초록 확인 · 물리 프로그램을 생성·시뮬레이션 검증하고 손 동작을 검색·맞춤해 만든 PhysState로 사전학습 영상 모델을 조건화하는 손-물체 영상 생성. 에고 명시 없음 |
 | 2026-12-03 | [2612.02003](https://arxiv.org/abs/2612.02003) | RIVEN: Reaction Intent Vector and Evidence Network for Egocentric Reaction Motion Generation | 6, 2 | 프리프린트 | — | 대기 | 초록 확인 · 반응 직전에 끝나는 실제 1인칭 영상에서 착용자의 3D 전신 반응 동작을 생성. EgoReReal(영상-텍스트-동작 2,280쌍)과 VLM 은닉 상태 기반 조건 경로 제안 |
 | 2026-12-03 | [2612.01632](https://arxiv.org/abs/2612.01632) | Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data | 5, 8 | 프리프린트 | — | 대기 | 초록 확인 · 1인칭·3인칭 사람 영상을 복원 대신 과제 수준으로 재연: 코딩 에이전트가 과제 명세를 쓰고 물리 정렬 컴파일러가 검증된 전신 덱스터러스 동작으로 합성·렌더. 에고에서 몸이 안 보이는 문제를 우회 |

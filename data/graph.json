@@ -5733,6 +5733,62 @@
    "venue": "",
    "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
    "scope": "범위 밖 후보 (3D 없음)"
+  },
+  {
+   "arxiv": "2612.03019",
+   "title": "RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos",
+   "found": "2026-12-04",
+   "axis_guess": "5",
+   "axis2_guess": "6",
+   "status": "대기",
+   "note": "초록 확인 · 관측·행동·접촉을 몸체 공통 표현으로 묶어 사람 에고 상호작용만으로 사전학습 비디오 확산 모델을 후학습, 그리퍼·덱스터러스 손·휴머노이드의 행동 결과와 접촉을 로봇별 파라미터 없이 예측",
+   "label": "RobotZero",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "핵심"
+  },
+  {
+   "arxiv": "2612.03175",
+   "title": "Vistral: Streaming Egocentric Video Generation Grounded in Exocentric 3D",
+   "found": "2026-12-04",
+   "axis_guess": "6",
+   "axis2_guess": "3",
+   "status": "대기",
+   "note": "초록 확인 · 동시 3인칭 영상을 3D 점군으로 한 번 올려 목표 에고 궤적 시점으로 청크별 렌더, 고정 자기회귀 비디오 확산 모델의 히스토리에 주입해 장기 exo→ego 스트리밍 생성의 드리프트 억제",
+   "label": "Vistral",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "핵심"
+  },
+  {
+   "arxiv": "2612.03463",
+   "title": "A dataset of hand and head kinematics, eye-tracking, and task progress during tea preparation in VR",
+   "found": "2026-12-04",
+   "axis_guess": "9",
+   "axis2_guess": "2",
+   "status": "대기",
+   "note": "초록 확인 · VR 차 만들기 과제 45명의 손·머리·시선·과제 진행 동기 데이터셋 TEAPOT, 물체-손·물체-시선 상호작용 라벨. 잡기 의도 예측에 시선·과제 상태가 도움",
+   "label": "TEAPOT",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "경계 (실제 에고 영상 아님, VR)"
+  },
+  {
+   "arxiv": "2612.03792",
+   "title": "Adaptive Query-Conditional Fusion for Egocentric Natural Language Query Grounding",
+   "found": "2026-12-04",
+   "axis_guess": "10",
+   "axis2_guess": "2",
+   "status": "대기",
+   "note": "초록 확인 · Ego4D NLQ에서 손 궤적을 보조 모달리티로 추가하고 질의 내용에 따라 가중하는 Query-Conditional Fusion. 3D 없음",
+   "label": "QCF-NLQ",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "범위 밖 후보 (3D 없음)"
   }
  ],
  "review_edges": [
