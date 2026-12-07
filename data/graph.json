@@ -5943,6 +5943,62 @@
    "venue": "",
    "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
    "scope": "범위 밖 후보 (3D 없음)"
+  },
+  {
+   "arxiv": "2612.06653",
+   "title": "GazeWAM: Intent-Aware Egocentric World Action Models",
+   "found": "2026-12-08",
+   "axis_guess": "6",
+   "axis2_guess": "9",
+   "status": "대기",
+   "note": "초록 확인 · 과거 0.75초 영상·머리/손목 동작·시선으로 다음 2초 영상과 동작을 생성하는 시선 조건 에고 월드-행동 모델. Nymeria 미관측 장소에서 예측 손이 의도한 물체에 닿는지 결정 수준 평가",
+   "label": "GazeWAM",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "핵심"
+  },
+  {
+   "arxiv": "2612.07222",
+   "title": "STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning",
+   "found": "2026-12-08",
+   "axis_guess": "1∩2",
+   "axis2_guess": "5",
+   "status": "대기",
+   "note": "초록 확인 · VLM으로 착용자 손을 골라 추적하고 시간 손 복원을 스테레오 스케일·위치에 고정하는 오프라인 메트릭 4D 에고 손 복원. HOT3D·UmeTrack·SHOW3D에서 절대 MPJPE 43.8% 감소, 로봇 정책 2.7배",
+   "label": "STIER",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "핵심"
+  },
+  {
+   "arxiv": "2612.07365",
+   "title": "MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction",
+   "found": "2026-12-08",
+   "axis_guess": "2",
+   "axis2_guess": "B",
+   "status": "대기",
+   "note": "초록 확인 · 에고 영상·양손 촉각·광학 MoCap을 시간 정렬한 손-물체 접촉 벤치(약 100시간, 4,300만 프레임, 과제 454·물체 219), 프레임 단위 접촉 정답",
+   "label": "MT-HOI",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "핵심"
+  },
+  {
+   "arxiv": "2612.07645",
+   "title": "EgoNavFlow: Generative Egocentric Forecasting for Indoor Wayfinding",
+   "found": "2026-12-08",
+   "axis_guess": "9",
+   "axis2_guess": "1",
+   "status": "대기",
+   "note": "초록 확인 · 1인칭 영상·시선·과거 머리 포즈로 미래 머리 포즈 궤적 분포를 조건부 흐름 정합으로 예측. 실내 길찾기 데이터셋 EIW(16.5시간, 과제 12종)",
+   "label": "EgoNavFlow",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "핵심"
   }
  ],
  "review_edges": [

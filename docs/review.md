@@ -5,6 +5,10 @@
 
 | 발견일 | arXiv | 제목 | 잠정 축 | 출간 상태 | 게재처 | 상태 | 메모 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 | [2612.07645](https://arxiv.org/abs/2612.07645) | EgoNavFlow: Generative Egocentric Forecasting for Indoor Wayfinding | 9, 1 | 프리프린트 | — | 대기 | 초록 확인 · 1인칭 영상·시선·과거 머리 포즈로 미래 머리 포즈 궤적 분포를 조건부 흐름 정합으로 예측. 실내 길찾기 데이터셋 EIW(16.5시간, 과제 12종) |
+| 2026-12-08 | [2612.07365](https://arxiv.org/abs/2612.07365) | MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction | 2, B | 프리프린트 | — | 대기 | 초록 확인 · 에고 영상·양손 촉각·광학 MoCap을 시간 정렬한 손-물체 접촉 벤치(약 100시간, 4,300만 프레임, 과제 454·물체 219), 프레임 단위 접촉 정답 |
+| 2026-12-08 | [2612.07222](https://arxiv.org/abs/2612.07222) | STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning | 1∩2, 5 | 프리프린트 | — | 대기 | 초록 확인 · VLM으로 착용자 손을 골라 추적하고 시간 손 복원을 스테레오 스케일·위치에 고정하는 오프라인 메트릭 4D 에고 손 복원. HOT3D·UmeTrack·SHOW3D에서 절대 MPJPE 43.8% 감소, 로봇 정책 2.7배 |
+| 2026-12-08 | [2612.06653](https://arxiv.org/abs/2612.06653) | GazeWAM: Intent-Aware Egocentric World Action Models | 6, 9 | 프리프린트 | — | 대기 | 초록 확인 · 과거 0.75초 영상·머리/손목 동작·시선으로 다음 2초 영상과 동작을 생성하는 시선 조건 에고 월드-행동 모델. Nymeria 미관측 장소에서 예측 손이 의도한 물체에 닿는지 결정 수준 평가 |
 | 2026-12-05 | [2612.06320](https://arxiv.org/abs/2612.06320) | EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture | 2 | 프리프린트 | — | 대기 | 초록 확인 · 몸을 향한 단안 이벤트 카메라와 희소 IMU를 결합한 에고 3D 전신 포즈 추정. 빠른 움직임·저조도·가림에 강건 |
 | 2026-12-05 | [2612.06297](https://arxiv.org/abs/2612.06297) | RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos | 5 | 프리프린트 | — | 대기 | 초록 확인 · 목적지로 이동하면서 말하는 사람을 향하는 상호작용 인지 내비게이션을 다인 에고 시청각 영상에서 학습해 휴머노이드 등에 적용. 3D 약함 |
 | 2026-12-05 | [2612.06274](https://arxiv.org/abs/2612.06274) | Clay4D: A Video Dataset of Whole-Body and Hand Interactions with Deforming Clay | 3, 2 | 프리프린트 | — | 대기 | 초록 확인 · 물레 도자기 제작의 멀티뷰 ego-exo 데이터셋(17대 동기, 2.2시간)과 몸·양손·변형되는 점토를 공유 메트릭 좌표로 복원하는 마커리스 주석 파이프라인 |
