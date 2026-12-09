@@ -5,6 +5,8 @@
 
 | 발견일 | arXiv | 제목 | 잠정 축 | 출간 상태 | 게재처 | 상태 | 메모 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 | [2612.13357](https://arxiv.org/abs/2612.13357) | Scale2Act: Exploring Efficient Embodied Pretraining Recipe with Egocentric and Robot Experience | 5, B | 프리프린트 | — | 대기 | 초록 확인 · 에고 사람 데이터와 로봇 시연을 섞는 체화 사전학습의 데이터 특성·활용·전략을 체계적으로 실험(Scale2Act-Study)하고 큐레이션 파이프라인·데이터셋 계열 제시. 초록 수치가 [A]·[N] 등 미기입 상태. 3D 약함, 빈칸 G1 관련 |
+| 2026-12-10 | [2612.13049](https://arxiv.org/abs/2612.13049) | ExoRoute: Activity-Aware Exocentric Conditioning for Exocentric-to-Egocentric Video Generation | 6 | 채택 | AAAI 2027 | 대기 | 초록 확인 · 목표 시점 카메라 포즈·손 포즈 같은 구조 대리 신호 없이, 두 시점에 공통인 활동 맥락(의미·…)을 다리로 삼아 3인칭→1인칭 영상 생성. 3D 약함 |
 | 2026-12-09 | [2612.11598](https://arxiv.org/abs/2612.11598) | EgoIDK: Benchmarking Abstention under Missing Visual Evidence in Egocentric Videos | 10 | 프리프린트 | — | 대기 | 초록 확인 · Ego4D 내레이터의 #unsure 태그로 자연스럽게 답할 수 없는 질문을 모은 응답 보류 벤치(490영상). 3D 없음 |
 | 2026-12-09 | [2612.11062](https://arxiv.org/abs/2612.11062) | HOI-GPT: Agentic 4D Hand-Object Reconstruction | 2 | 프리프린트 | — | 대기 | 초록 확인 · 멀티모달 에이전트가 추론·기하 보정·검증 루프로 단안 영상의 4D 손-물체 복원을 적응적으로 개선. 에고 명시 없음 |
 | 2026-12-09 | [2612.10702](https://arxiv.org/abs/2612.10702) | EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation | 5, 1∩2 | 프리프린트 | — | 대기 | 초록 확인 · 단일 에고 영상에서 사람 동작·물체·상호작용을 실제 스케일 공통 좌표로 복원하고, 에이전트가 물리 파라미터·충돌 형상을 보정해 휴머노이드 전신 덱스터러스 이동-조작(강체·관절 물체)으로 변환 |

@@ -6195,6 +6195,34 @@
    "venue": "",
    "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
    "scope": "범위 밖 후보 (3D 없음, 축 10)"
+  },
+  {
+   "arxiv": "2612.13049",
+   "title": "ExoRoute: Activity-Aware Exocentric Conditioning for Exocentric-to-Egocentric Video Generation",
+   "found": "2026-12-10",
+   "axis_guess": "6",
+   "axis2_guess": "",
+   "status": "대기",
+   "note": "초록 확인 · 목표 시점 카메라 포즈·손 포즈 같은 구조 대리 신호 없이, 두 시점에 공통인 활동 맥락(의미·…)을 다리로 삼아 3인칭→1인칭 영상 생성. 3D 약함",
+   "label": "ExoRoute",
+   "pub": "채택",
+   "venue": "AAAI 2027",
+   "pub_evidence": "arXiv Comments: Accepted in AAAI 2027",
+   "scope": "경계 (3D 약함)"
+  },
+  {
+   "arxiv": "2612.13357",
+   "title": "Scale2Act: Exploring Efficient Embodied Pretraining Recipe with Egocentric and Robot Experience",
+   "found": "2026-12-10",
+   "axis_guess": "5",
+   "axis2_guess": "B",
+   "status": "대기",
+   "note": "초록 확인 · 에고 사람 데이터와 로봇 시연을 섞는 체화 사전학습의 데이터 특성·활용·전략을 체계적으로 실험(Scale2Act-Study)하고 큐레이션 파이프라인·데이터셋 계열 제시. 초록 수치가 [A]·[N] 등 미기입 상태. 3D 약함, 빈칸 G1 관련",
+   "label": "Scale2Act",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음, 초록 수치 미기입(v1)",
+   "scope": "경계 (3D 약함)"
   }
  ],
  "review_edges": [
