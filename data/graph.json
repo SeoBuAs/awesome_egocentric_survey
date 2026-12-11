@@ -6307,6 +6307,48 @@
    "venue": "AAAI 2027",
    "pub_evidence": "arXiv Comments: Accepted by AAAI 2027",
    "scope": "범위 밖 후보 (3D 없음)"
+  },
+  {
+   "arxiv": "2612.15791",
+   "title": "EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation",
+   "found": "2026-12-12",
+   "axis_guess": "6",
+   "axis2_guess": "2",
+   "status": "대기",
+   "note": "초록 확인 · 복원된 실제 3D 환경의 뷰 정렬 깊이·의미 단서로 공간 접지를 유지하면서 에고 영상과 3D 양손 궤적을 함께 생성하는 확산 프레임워크, 영상 확산 중간 특징에서 3D 손 궤적 직접 디코딩",
+   "label": "EgoStage",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "핵심"
+  },
+  {
+   "arxiv": "2612.16424",
+   "title": "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos",
+   "found": "2026-12-12",
+   "axis_guess": "6",
+   "axis2_guess": "3",
+   "status": "대기",
+   "note": "초록 확인 · 움직이는 카메라도 포함한 단안 3인칭 영상에서 복원 씬 기하·사람 동작·카메라 단서로 사전학습 영상 생성기를 유도해 1인칭 영상 생성. Ego-Exo4D·Nymeria 평가",
+   "label": "Casual Exo2Ego",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "핵심"
+  },
+  {
+   "arxiv": "2612.15958",
+   "title": "AnchorPoser: Real-Time Avatar Video from Noisy Wearables via Physics-Grounded Denoising and Room-Anchored Pose",
+   "found": "2026-12-12",
+   "axis_guess": "2",
+   "axis2_guess": "",
+   "status": "대기",
+   "note": "초록 확인 · 몸에 단 IMU+UWB 태그 6개로 방 좌표에 고정된 전신 포즈를 추정해 방 스캔 속 3D 가우시안 아바타 영상을 카메라 없이 생성, W2V 데이터셋(1.6시간). 에고 카메라 입력 없음",
+   "label": "AnchorPoser",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "경계 (카메라 입력 없음)"
   }
  ],
  "review_edges": [

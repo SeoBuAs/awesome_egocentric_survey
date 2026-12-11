@@ -5,6 +5,9 @@
 
 | 발견일 | arXiv | 제목 | 잠정 축 | 출간 상태 | 게재처 | 상태 | 메모 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-12 | [2612.16424](https://arxiv.org/abs/2612.16424) | Casual Exo2Ego: From Third-Person Recordings to First-Person Videos | 6, 3 | 프리프린트 | — | 대기 | 초록 확인 · 움직이는 카메라도 포함한 단안 3인칭 영상에서 복원 씬 기하·사람 동작·카메라 단서로 사전학습 영상 생성기를 유도해 1인칭 영상 생성. Ego-Exo4D·Nymeria 평가 |
+| 2026-12-12 | [2612.15958](https://arxiv.org/abs/2612.15958) | AnchorPoser: Real-Time Avatar Video from Noisy Wearables via Physics-Grounded Denoising and Room-Anchored Pose | 2 | 프리프린트 | — | 대기 | 초록 확인 · 몸에 단 IMU+UWB 태그 6개로 방 좌표에 고정된 전신 포즈를 추정해 방 스캔 속 3D 가우시안 아바타 영상을 카메라 없이 생성, W2V 데이터셋(1.6시간). 에고 카메라 입력 없음 |
+| 2026-12-12 | [2612.15791](https://arxiv.org/abs/2612.15791) | EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation | 6, 2 | 프리프린트 | — | 대기 | 초록 확인 · 복원된 실제 3D 환경의 뷰 정렬 깊이·의미 단서로 공간 접지를 유지하면서 에고 영상과 3D 양손 궤적을 함께 생성하는 확산 프레임워크, 영상 확산 중간 특징에서 3D 손 궤적 직접 디코딩 |
 | 2026-12-11 | [2612.15177](https://arxiv.org/abs/2612.15177) | Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data | 5, 6 | 프리프린트 | — | 대기 | 초록 확인 · 에고 사람 영상·실로봇·시뮬레이션 14개 데이터셋 약 6,100시간으로 2단계 지속 사전학습한 월드-행동 모델과 품질 선별 파이프라인 Atom-Cur. 3D 약함 |
 | 2026-12-11 | [2612.15069](https://arxiv.org/abs/2612.15069) | Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models | 5, 6 | 프리프린트 | — | 대기 | 초록 확인 · 고정 모델·로봇 후학습 프로토콜에서 설계 선택(행동 기준 좌표계·공동 감독·영상만 사전학습·사람 외형·카메라 움직임)을 하나씩 바꾸는 에고 전용 WAM 사전학습 통제 연구 후 대규모 적용. 빈칸 G1 관련 |
 | 2026-12-11 | [2612.14935](https://arxiv.org/abs/2612.14935) | Learning from Competing Memories for Egocentric 3D Object Tracking | 7, 2 | 프리프린트 | — | 대기 | 초록 확인 · 지속 에고 3D 물체 추적에서 단일 연관 가설 대신 독립적으로 진화하는 경쟁 메모리 여러 개를 유지하고 순위화(CoMem). EPIC-KITCHENS·IT3DEgo·HD-EPIC SOTA |
