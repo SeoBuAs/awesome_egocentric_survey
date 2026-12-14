@@ -6349,6 +6349,62 @@
    "venue": "",
    "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
    "scope": "경계 (카메라 입력 없음)"
+  },
+  {
+   "arxiv": "2612.17667",
+   "title": "EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work",
+   "found": "2026-12-15",
+   "axis_guess": "B",
+   "axis2_guess": "1∩2",
+   "status": "대기",
+   "note": "초록 확인 · 실제 직장 작업자의 대규모 에고 데이터셋. 스테레오 기하·카메라 추적·IMU를 결합한 자동 파이프라인 StereoREACH로 카메라·손 동작을 중력 정렬 메트릭 공통 좌표로 복원, 원자 행동 설명 정렬. 에고 손 포즈 추정·로봇 정책 개선",
+   "label": "EgoREACH",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "핵심"
+  },
+  {
+   "arxiv": "2612.18207",
+   "title": "MiroHand: A Unified Multimodal Model for Egocentric Hand Reconstruction",
+   "found": "2026-12-15",
+   "axis_guess": "1∩2",
+   "axis2_guess": "2",
+   "status": "대기",
+   "note": "초록 확인 · RGB·깊이·내부/외부 파라미터를 Mixture-of-Transformers로 함께 다루고 광선 정렬 가상 카메라에서 손을 예측하는 월드 좌표·메트릭 스케일 에고 손 복원 통합 모델. 다양한 카메라 모델을 하나로 처리",
+   "label": "MiroHand",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "핵심"
+  },
+  {
+   "arxiv": "2612.17691",
+   "title": "HArMo: Keypose-Guided Hand Articulated Motion Forecasting in Egocentric Views",
+   "found": "2026-12-15",
+   "axis_guess": "2",
+   "axis2_guess": "4",
+   "status": "대기",
+   "note": "초록 확인 · 에고 프레임 1장과 캡션으로 5초 양손 MANO 동작을 예측. VLM이 손 단계를 쓰고, 이미지 패치에 접지한 목표 키포즈를 3D로 올린 뒤 흐름 정합 디코더가 손을 이동. EgoDex 41.7만 구간(580시간) 주석",
+   "label": "HArMo",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "핵심"
+  },
+  {
+   "arxiv": "2612.18100",
+   "title": "EgoReal2Sim: Generating Physically Grounded Egocentric Interactions via Self-Improving Agentic Simulation",
+   "found": "2026-12-15",
+   "axis_guess": "8",
+   "axis2_guess": "2",
+   "status": "대기",
+   "note": "초록 확인 · 실제 캡처 재구성·변형 또는 텍스트로 시뮬레이션에서 에고 손-물체 상호작용을 생성하고 정점별 손 힘 라벨을 부여하는 자기개선 에이전트 프레임워크. 뉴턴-오일러 일관성 98.4%",
+   "label": "EgoReal2Sim",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "핵심"
   }
  ],
  "review_edges": [
