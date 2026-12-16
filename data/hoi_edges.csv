@@ -31,3 +31,6 @@ BeyondRigidHands,CodeHOI,cross,추정,같은 저자 그룹(Seonghwan Park·Min-G
 HORCRUX,BeyondRigidHands,cross,추정,같은 저자 그룹의 동시기 연구. 복원(HORCRUX) 결과를 피부 접촉으로 다듬는 관계로 볼 수 있음
 ManipTrans,OATH,cross,추정,사람 손 시연을 물리 시뮬레이션에서 로봇손으로 옮기는 같은 과제. OATH는 물체 비의존
 PiHand,HARI4D,cross,추정,"같은 그룹(Pons-Moll) 동시기 손-물체 연구. PiHand는 물리 정책, HARI4D는 4D 복원"
+HaNDF,DexNDF,cross,추정,같은 저자(Zuhao Liu·Tolga Birdal)의 물체 조건 신경 거리장 손 prior. DexNDF는 로봇손 교차 몸체 확장
+HearTheContact,SoundMimic,cross,추정,같은 저자(Ruochen Hou·Dennis W. Hong)의 동시기 연구. 음향 기반 리타게팅 → 폐루프 추적
+OATH,Toccata,cross,추정,사람 HOI 시연을 로봇손 물리 추적으로 옮기는 같은 과제. Toccata는 월드 모델 기울기 사용

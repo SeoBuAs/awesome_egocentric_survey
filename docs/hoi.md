@@ -3,7 +3,7 @@
 > `scripts/build.py`가 `data/hoi.csv`에서 자동 생성합니다. 직접 수정하지 마세요.
 > 에고센트릭 지형도와 별개인 번외 정리입니다. 그래프·통계·검토 대기·데일리 스캔에 포함되지 않습니다.
 
-## 정지 잡기 생성·접촉 보정 (9)
+## 정지 잡기 생성·접촉 보정 (11)
 
 | 연구 | 게재처 | arXiv | 대상 | 방식 | 물리 고려 | 관련성 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16,6 +16,8 @@
 | HaNDF: Object-Conditioned Geometric Neural Hand Distance Fields | NeurIPS 2026 (저자 표기) | [2611.08578](https://arxiv.org/abs/2611.08578) | MANO 손 (물체 조건) | 물체 조건 신경 거리장의 영준위 집합으로 그럴듯한 손 관절을 표현하고 리만 기하로 투영하는 HOI prior | 없음 (기하 prior) | 잡기 생성·보정에 쓸 수 있는 물체 조건 손 자세 prior |
 | DenseHap: Dense Hand Haptic Estimation from Monocular Images | arXiv | [2610.26583](https://arxiv.org/abs/2610.26583) | 손 (단일 이미지) | 단일 이미지에서 손 거리장·접촉·압력과 손 복원을 세 헤드로 함께 추정 | 간접적 (접촉·압력 추정) | 보지 않은 데이터셋에서 접촉 F1 +8.5%p 보고 |
 | VACO: Vertex-Aligned Decoding for Dense Hand Contact Estimation from a Single Image | arXiv | [2611.17755](https://arxiv.org/abs/2611.17755) | MANO 손 (단일 이미지) | MANO 정점마다 투영 위치의 국소 특징을 읽는 정점 정렬 디코더로 조밀 손 접촉 추정 | 간접적 (정점별 접촉) | 접촉이 이웃 비접촉 표면으로 번지는 문제를 줄임 |
+| HandQuery: Dense Vertex Queries for Multi-View 4D Hand Reconstruction | arXiv | [2611.36369](https://arxiv.org/abs/2611.36369) | MANO 손 (보정 멀티뷰 영상) | 시공간·교차 뷰 융합 인코더와 독립 MANO 정점 질의로 조밀 2D 랜드마크·가시성·불확실도를 예측하고 불확실도 인지 멀티뷰 피팅으로 4D 손 메시 복원 | 없음 (운동학) | 마커리스 멀티뷰 손 캡처 품질 향상. 모방학습·HOI 분석용 손 관측 |
+| Tool Pose Estimation and Tracking Needs a Helping Hand | arXiv | [2611.36594](https://arxiv.org/abs/2611.36594) | 손 + 손에 쥔 도구 (RGB-D) | 손·물체 마스크를 입력으로 쓰는 렌더-비교 반복 정제와 실루엣이 손·물체 영역 안에 있도록 하는 손실로 가려진 도구 6-DoF 포즈 추적 | 간접적 (손-도구 기하 관계) | 손을 가림 요인이 아니라 정보원으로 쓰는 도구 포즈 추정. 도구 사용 MoCap 데이터셋 공개 |
 
 ## MANO 손 + 물리 강화학습 (4)
 
@@ -26,7 +28,7 @@
 | GraspXL: Generating Grasping Motions for Diverse Objects at Scale | ECCV 2024 | [2403.19649](https://arxiv.org/abs/2403.19649) | MANO 손 + 로봇손 | 물체 58개로 학습한 RL 정책 하나로 처음 보는 물체 50만 개 이상을 82.2% 성공률로 잡고 움직임. 손-물체 상호작용 데이터 불필요 | 물리 기반 | 가장 유력. 물체별 학습 없이 쓰거나, 공개된 50만+ 물체 생성 동작을 바로 가져다 쓸 수 있음 |
 | PiHand: Latent Hand-Object Interaction Priors for Physics-Based Policy Learning | — | [2610.31299](https://arxiv.org/abs/2610.31299) | 손 (MANO 사용 여부 미확인) | 모캡 추종 전문가 정책들을 목표 조건 VAE로 증류해 잠재 HOI prior를 만들고, 그 잠재 공간에서 잔차 탐색으로 조작 과제 해결. 단일 보상·커리큘럼 없음 | 물리 기반 | 최신(10월). 손 동작 prior를 재사용하는 방식이라 새 과제 적응이 빠를 가능성 |
 
-## 미분 가능 물리·영상→물리 보정 (7)
+## 미분 가능 물리·영상→물리 보정 (8)
 
 | 연구 | 게재처 | arXiv | 대상 | 방식 | 물리 고려 | 관련성 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -37,8 +39,9 @@
 | StableGrasp: Reconstructing Physically Stable Human Hand Grasps from Single Images | arXiv | [2610.09195](https://arxiv.org/abs/2610.09195) | MANO 손 (단일 이미지) | 미분 가능 시뮬 최적화로 보이는 손 자세와 잡기를 안정시키는 제어 목표를 분리해 복원 | 물리 기반 (미분 가능 시뮬레이션) | 영상 복원 잡기를 물리적으로 유효하게 만드는 영상→물리 보정 사례 |
 | CodeHOI: Code with Agents for Physically Plausible 4D Hand-Object Interaction | arXiv | [2611.31976](https://arxiv.org/abs/2611.31976) | 손 + 다양한 재질 물체 | 코딩 에이전트가 물체 물성과 손 구동을 프로그램으로 작성해 물리적으로 그럴듯한 4D HOI 생성 | 물리 기반 (프로그램으로 재질별 물리 기술) | 강체 밖 재질까지 다루는 물리 HOI 생성. 빈칸 G9(변형 물체)과 연결 |
 | HARI4D: Hand-Articulation Aware 4D Reconstruction of Human-Object Interaction | arXiv | [2611.32932](https://arxiv.org/abs/2611.32932) | 전신 + 관절 손 + 물체 (단안 RGB) | 이력 인지 물체 추적기와 손 관절 인지 복원으로 손이 물체를 뚫거나 뜨지 않는 4D 사람-물체 상호작용 복원 | 간접적 (관통·떠 있음 감소) | 전신 HOI 복원에서 손을 놓치던 문제를 보완 |
+| HapTwin: Learning Articulated Object Dynamics from a Single Visuo-Haptic Hand Interaction | arXiv | [2611.41593](https://arxiv.org/abs/2611.41593) | 손 + 관절 물체 (RGB-D + 손끝 힘 센서) | 측정 힘·표면 제약 접촉·프레임별 포즈로 관절 저항 법칙을 학습, 미분 가능 롤아웃으로 포즈·영상·접촉력을 함께 맞춤 | 물리 기반 (미분 가능 롤아웃) | 자연스러운 손 상호작용 한 번으로 저항까지 재현하는 관절 물체 디지털 트윈 |
 
-## 전신 휴머노이드 + 물리 (8)
+## 전신 휴머노이드 + 물리 (9)
 
 | 연구 | 게재처 | arXiv | 대상 | 방식 | 물리 고려 | 관련성 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -50,8 +53,9 @@
 | MaskedManipulator (MaskedMimic의 전신 물체 조작 확장) | — | [2505.19086](https://arxiv.org/abs/2505.19086) | 전신 휴머노이드 + 손 | MaskedMimic을 전신 물체 조작으로 확장 | 물리 기반 | 전신 조작 제어기 후보 |
 | InterReal: A Unified Physics-Based Imitation Framework for Learning Human-Object Interaction Skills | — | [2603.07516](https://arxiv.org/abs/2603.07516) | 휴머노이드 (실제 로봇 포함) | 물리 기반 HOI 모방을 실제 휴머노이드 로봇까지 확장 | 물리 기반 | PhysHOI 계열의 실로봇 방향 |
 | CoorDex: Coordinating Body and Hand Priors for Continuous Dexterous Humanoid Loco-Manipulation | — | [2606.23680](https://arxiv.org/abs/2606.23680) | 전신 휴머노이드 + 손 | 몸·손 prior를 고정 잠재 행동 공간으로 두고 잔차 RL로 이동하며 조작 | 물리 기반 | Omnigrasp와 가장 가까운 2026년 후속 방향 (잡기보다 연속 이동 조작) |
+| WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos | arXiv | [2612.13359](https://arxiv.org/abs/2612.13359) | 단안 사람 영상 → 휴머노이드 (Unitree G1) | 손 자세를 로봇-물체 운동의 양방향 인터페이스로 삼아 물체 궤적·손가락 관절 복원 없이 전신 덱스터러스 조작 참조 생성 | 물리 기반 (시뮬레이션, 예비 결과) | 시연 하나를 호환 물체·잡기에 재사용하는 조합형 데이터 생성 |
 
-## 사람 손 → 로봇손 전이 (6)
+## 사람 손 → 로봇손 전이 (13)
 
 | 연구 | 게재처 | arXiv | 대상 | 방식 | 물리 고려 | 관련성 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -61,14 +65,23 @@
 | DexMachina: Functional Retargeting for Bimanual Dexterous Manipulation | ICML 2026 (NVIDIA 페이지 표기) | [2505.24853](https://arxiv.org/abs/2505.24853) | 사람 손 → 로봇 양손 | 시연 하나에서 물체 상태를 따라가도록 학습. 점점 약해지는 가상 물체 제어기 커리큘럼 | 물리 기반 | 로봇 쪽 |
 | EmbodyHOI: Embodiment-Aware Generation of Hand-Object Interactions for Humanoid Dexterous Manipulation | arXiv | [2610.27242](https://arxiv.org/abs/2610.27242) | MANO 손 → 휴머노이드 손 (G1, H1-2) | 동결된 flow matching HOI 생성기 샘플링 루프 안에서 미분 가능 IK로 로봇 도달 가능성을 유도 | 운동학 (IK 유도, 물리 시뮬 아님) | ARCTIC 궤적 기준 리타게팅 손목 오차 8.9 cm→0.6 cm. 생성 단계에서 체현 차이를 반영 |
 | OATH: Object-Agnostic Tracking for Dexterous Hands, Enabling Rapid Physics-based Retargeting | arXiv | [2610.14379](https://arxiv.org/abs/2610.14379) | 사람 손 → 로봇손 | 물리 기반 리타게팅을 잔차 학습 문제로 바꿔 물체별 학습 없이 임의 형상에 제로샷 일반화 | 물리 기반 (RL 잔차 추적) | ManipTrans·DexMachina류 물리 리타게팅을 물체 비의존으로 확장 |
+| DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations | arXiv | [2611.39288](https://arxiv.org/abs/2611.39288) | 사람 손 시연 → 로봇손 | 사람 시연 40.1시간(DexEmpla)의 리타깃 손-물체 동작을 단일 정책이 추적하도록 모델 기반 RL로 학습, 새 물체·동작에 일반화 | 물리 기반 (모델 기반 RL) | 손 안 조작(회전·이동·재파지) 추적. 시뮬 미관측 동작 80.4%·새 물체 69.7% |
+| EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands | arXiv | [2612.03948](https://arxiv.org/abs/2612.03948) | 사람 동작 → 휴머노이드·로봇손 | 사전 계산한 경량 기하 대리체와 선형화·가지치기 제약으로 이동·덱스터러스 조작·전신 HOI 리타게팅을 CPU에서 통합 처리 | 운동학 (접촉·충돌 제약) | 접촉 인지 최적화 대비 8~600배 빠름. 6개 데이터셋·휴머노이드 2종·로봇손 2종 |
+| Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients | arXiv | [2612.06199](https://arxiv.org/abs/2612.06199) | 사람 HOI → 로봇손 | 접촉 렌치로만 물체를 움직이는 물체 조건 월드 모델의 기울기와 접촉 전 SDF 유도로 범용 덱스터러스 손-물체 추적 정책 학습 | 물리 기반 (월드 모델 기울기) | RL 계산량 문제를 미분 가능 대리 모델로 해결. 무작위 동역학 1,944궤적 평가 |
+| TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining | arXiv | [2612.07347](https://arxiv.org/abs/2612.07347) | 촉각 장갑 → 로봇손 촉각 센서 | 센서 배치를 공유 MANO 표면에 등록해 접촉을 국소화하고 자기지도 트랜스포머·단조 보정기로 장갑 촉각을 로봇손 고유 택셀로 재학습 없이 변환 | 간접적 (촉각 신호 변환) | 운동학 리타게팅에 빠져 있던 촉각 전이 |
+| Hear the Contact: Retargeting Human Hand Motion and Sound to a Dexterous Robot Hand with an Acoustic World Model | arXiv | [2612.09437](https://arxiv.org/abs/2612.09437) | 사람 손 + 접촉 소리 → 로봇손 | 손 동작과 접촉 소리를 함께 참조로 삼아 음향 월드 모델로 두드리기·긁기 기술을 로봇손에 리타게팅 | 물리 기반 (음향 월드 모델) | 물체가 움직이지 않는 기술에서 소리로 접촉 정보를 보충 |
+| SoundMimic: Tracking Hand Motion and Contact Sound through a Differentiable Acoustic World Model | arXiv | [2612.09444](https://arxiv.org/abs/2612.09444) | 사람 손 + 접촉 소리 → 로봇손 | 미분 가능 음향 월드 모델로 손 동작과 접촉 소리 두 참조를 추적하는 피드백 정책 | 물리 기반 (미분 가능 음향 모델) | Hear the Contact의 폐루프 확장 |
+| DexCoRe: Hand-Only Dexterous Retargeting from Offline Hand--Object Interactions | arXiv | [2612.14623](https://arxiv.org/abs/2612.14623) | 사람 손 (장갑) → 로봇손 | 시뮬 장갑 잡기에서 접촉 메모리 상호작용 그래프로 만든 오프라인 접촉 일관 쌍으로 손만 보는 리타게터를 감독, CPU 0.99ms | 운동학 (접촉 일관 쌍 감독) | 실행 시 물체 인식 없이 접촉 기하 보존. 예비(1단계) 결과 |
 
-## 로봇손 잡기 (참고) (3)
+## 로봇손 잡기 (참고) (5)
 
 | 연구 | 게재처 | arXiv | 대상 | 방식 | 물리 고려 | 관련성 |
 | --- | --- | --- | --- | --- | --- | --- |
 | DexGraspNet: A Large-Scale Robotic Dexterous Grasp Dataset for General Objects Based on Simulation | ICRA 2023 | [2210.02697](https://arxiv.org/abs/2210.02697) | 로봇손 (ShadowHand) | 물체 5,355개에 대한 잡기 132만 개를 Isaac Gym에서 검증한 데이터셋 | 물리 기반 | 사람 손이 아님. 물체 다양성 참고 |
 | UniDexGrasp: Universal Robotic Dexterous Grasping via Learning Diverse Proposal Generation and Goal-Conditioned Policy | CVPR 2023 | [2303.00938](https://arxiv.org/abs/2303.00938) | 로봇손 | 잡기 제안 생성 + 목표 조건 정책 2단계 | 물리 기반 (RL) | 사람 손이 아님 |
 | UniDexGrasp++: Improving Dexterous Grasping Policy Learning via Geometry-aware Curriculum and Iterative Generalist-Specialist Learning | ICCV 2023 | [2304.00464](https://arxiv.org/abs/2304.00464) | 로봇손 | 기하 인지 커리큘럼 + 일반-전문 정책 반복 학습. 학습/시험 성공률 85.4/78.2% | 물리 기반 (RL) | 사람 손이 아님 |
+| Dex-S0: A Hand-Object Interaction Controller to Map Coarse Behaviors into Fine-Grained Actions | arXiv | [2611.38281](https://arxiv.org/abs/2611.38281) | 다지 로봇손 | 범용 정책의 기술 라벨·거친 궤적을 고유감각·손목 깊이로 접지해 손가락 단위 행동으로 바꾸는 국소 HOI 제어기 | 물리 기반 (시뮬·실로봇 정책) | 사람 손이 아님. 상위 계획과 손가락 접촉 실행을 잇는 하위 제어기 |
+| DexNDF: Object-Aware Geometric Dexterous Hand Priors | arXiv | [2612.06306](https://arxiv.org/abs/2612.06306) | 여러 로봇손 (교차 몸체) | 회전 관절을 원환면 곱(TorusHand)으로 표현한 물체 인지 신경 거리장을 에너지 모델로 학습, 몸체 임베딩과 경량 어댑터로 미관측 로봇손에 제로샷 | 없음 (기하 prior) | HaNDF의 로봇손 확장. 6개 몸체 학습 + 미관측 손 1종 |
 
 ## 연결
 
@@ -106,3 +119,6 @@
 | HORCRUX → Beyond Rigid Hands | 개념 연결 | 추정 | 같은 저자 그룹의 동시기 연구. 복원(HORCRUX) 결과를 피부 접촉으로 다듬는 관계로 볼 수 있음 |
 | ManipTrans → OATH | 개념 연결 | 추정 | 사람 손 시연을 물리 시뮬레이션에서 로봇손으로 옮기는 같은 과제. OATH는 물체 비의존 |
 | PiHand → HARI4D | 개념 연결 | 추정 | 같은 그룹(Pons-Moll) 동시기 손-물체 연구. PiHand는 물리 정책, HARI4D는 4D 복원 |
+| HaNDF → DexNDF | 개념 연결 | 추정 | 같은 저자(Zuhao Liu·Tolga Birdal)의 물체 조건 신경 거리장 손 prior. DexNDF는 로봇손 교차 몸체 확장 |
+| Hear the Contact → SoundMimic | 개념 연결 | 추정 | 같은 저자(Ruochen Hou·Dennis W. Hong)의 동시기 연구. 음향 기반 리타게팅 → 폐루프 추적 |
+| OATH → Toccata | 개념 연결 | 추정 | 사람 HOI 시연을 로봇손 물리 추적으로 옮기는 같은 과제. Toccata는 월드 모델 기울기 사용 |
