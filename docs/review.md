@@ -5,6 +5,10 @@
 
 | 발견일 | arXiv | 제목 | 잠정 축 | 출간 상태 | 게재처 | 상태 | 메모 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 | [2612.24835](https://arxiv.org/abs/2612.24835) | Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video | B, 1∩2 | 기술 보고서 | — | 대기 | 초록 확인 · 동결된 Cosmos 3 MoT 월드 모델을 파라미터 효율 적응해 행동 언어·양손 3D 포즈·메트릭 머리 카메라 궤적을 단안/스테레오 에고 영상에서 한 번에 예측하는 통합 주석기(16초 클립당 6.7초) |
+| 2026-12-17 | [2612.24441](https://arxiv.org/abs/2612.24441) | EgoAhead: Egocentric Human Motion Understanding with Joint Video-Motion Prediction | 6, 2 | 프리프린트 | — | 대기 | 초록 확인 · 웨어러블 포즈·IMU 입력을 더한 통합 멀티모달 모델이 동작 서술과 미래 영상·포즈 예측을 함께 학습, 사전 계산 3D 장면 특징 없이 착용자 미래 동작 서술 |
+| 2026-12-17 | [2612.24275](https://arxiv.org/abs/2612.24275) | StepGauss: Reconstructing Evolving 3D Scenes from Egocentric Videos | 1 | 프리프린트 | — | 대기 | 초록 확인 · 물체 재배치로 변하는 장면을 시간 불변 단일 배경으로 가정하던 전경-배경 분해 대신, 시간에 따라 진화하는 3D 배경을 갖는 가우시안 기반 에고 영상 장면 복원 |
+| 2026-12-17 | [2612.23701](https://arxiv.org/abs/2612.23701) | $Σ_0$: From Human Interaction and Motion to Humanoid Loco-Manipulation | 5 | 프리프린트 | — | 대기 | 초록 확인 · 에고 영상의 손목·손끝 궤적으로 상호작용 prior, 희소 골격 동작 복원·예측으로 협응 prior를 따로 학습하고 로봇 후학습에서 결합하는 휴머노이드 이동-조작 VLA |
 | 2026-12-16 | [2612.22525](https://arxiv.org/abs/2612.22525) | EgoWrist: Reconstructing World-Space Hand Interaction from Head and Wrist Videos | 1∩2, 3 | 프리프린트 | — | 대기 | 초록 확인 · 동기 머리+양 손목 RGB 영상에서 월드 좌표 손 동작과 조밀 손-물체 접촉 추정(MVHT). MoCap 합성 EgoWristSynth 학습, 멀티뷰 피팅 EgoWristReal 평가 |
 | 2026-12-16 | [2612.22349](https://arxiv.org/abs/2612.22349) | SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning | 5, 2 | 프리프린트 | — | 대기 | 초록 확인 · 가림에 강한 손-물체 추적 보정과 접촉 유도 커리큘럼 동역학 최적화로 에고 사람 영상에서 덱스터러스 로봇 시연을 효율적으로 생성 |
 | 2026-12-16 | [2612.21962](https://arxiv.org/abs/2612.21962) | Revisiting Exo2Ego in Robotics: Single-Step vs. Multi-Step Spatial Perspective Synthesis | 6 | 채택 | IEEE-RAS Humanoids 2026 | 대기 | 초록 확인 · 로봇이 사람 시점을 합성하는 exo→ego 매핑에서 직접 예측·흐름 정합·확산을 비교해, 가림 없는 경우 단일 단계로 충분하다는 지각-왜곡 트레이드오프 보고 |

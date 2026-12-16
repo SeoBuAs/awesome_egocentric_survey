@@ -6573,6 +6573,62 @@
    "venue": "",
    "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
    "scope": "경계 (3D 약함)"
+  },
+  {
+   "arxiv": "2612.24275",
+   "title": "StepGauss: Reconstructing Evolving 3D Scenes from Egocentric Videos",
+   "found": "2026-12-17",
+   "axis_guess": "1",
+   "axis2_guess": "",
+   "status": "대기",
+   "note": "초록 확인 · 물체 재배치로 변하는 장면을 시간 불변 단일 배경으로 가정하던 전경-배경 분해 대신, 시간에 따라 진화하는 3D 배경을 갖는 가우시안 기반 에고 영상 장면 복원",
+   "label": "StepGauss",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "핵심"
+  },
+  {
+   "arxiv": "2612.24835",
+   "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
+   "found": "2026-12-17",
+   "axis_guess": "B",
+   "axis2_guess": "1∩2",
+   "status": "대기",
+   "note": "초록 확인 · 동결된 Cosmos 3 MoT 월드 모델을 파라미터 효율 적응해 행동 언어·양손 3D 포즈·메트릭 머리 카메라 궤적을 단안/스테레오 에고 영상에서 한 번에 예측하는 통합 주석기(16초 클립당 6.7초)",
+   "label": "Anneal",
+   "pub": "기술 보고서",
+   "venue": "",
+   "pub_evidence": "arXiv Comments: Technical report",
+   "scope": "핵심"
+  },
+  {
+   "arxiv": "2612.24441",
+   "title": "EgoAhead: Egocentric Human Motion Understanding with Joint Video-Motion Prediction",
+   "found": "2026-12-17",
+   "axis_guess": "6",
+   "axis2_guess": "2",
+   "status": "대기",
+   "note": "초록 확인 · 웨어러블 포즈·IMU 입력을 더한 통합 멀티모달 모델이 동작 서술과 미래 영상·포즈 예측을 함께 학습, 사전 계산 3D 장면 특징 없이 착용자 미래 동작 서술",
+   "label": "EgoAhead",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "핵심"
+  },
+  {
+   "arxiv": "2612.23701",
+   "title": "$Σ_0$: From Human Interaction and Motion to Humanoid Loco-Manipulation",
+   "found": "2026-12-17",
+   "axis_guess": "5",
+   "axis2_guess": "",
+   "status": "대기",
+   "note": "초록 확인 · 에고 영상의 손목·손끝 궤적으로 상호작용 prior, 희소 골격 동작 복원·예측으로 협응 prior를 따로 학습하고 로봇 후학습에서 결합하는 휴머노이드 이동-조작 VLA",
+   "label": "Sigma0",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "핵심"
   }
  ],
  "review_edges": [
@@ -8902,6 +8958,66 @@
    "relevance": "실행 시 물체 인식 없이 접촉 기하 보존. 예비(1단계) 결과",
    "status": "원문 기준",
    "note": "arxiv.org 초록 확인 (2026-12-16) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
+  },
+  {
+   "id": "HMH",
+   "label": "Human→Meta-Human→Humanoid",
+   "title": "Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos",
+   "year": "2026",
+   "venue": "arXiv",
+   "arxiv": "2612.23185",
+   "group": "D",
+   "subject": "단안 3인칭 영상 → 휴머노이드",
+   "method": "에이전트가 찾은 접촉 구간으로 사람·물체 4D 복원, 접촉 유도 전신 리타게팅, 미분 가능 월드 모델 제어의 3단계로 실행 가능한 휴머노이드 시연 생성",
+   "physics": "물리 기반 (미분 가능 월드 모델 제어)",
+   "relevance": "3인칭 일상 영상에서 전신 덱스터러스 휴머노이드 데이터 확장. 기술 보고서",
+   "status": "원문 기준",
+   "note": "arxiv.org 초록 확인 (2026-12-17) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
+  },
+  {
+   "id": "CRGrasp",
+   "label": "CR-Grasp",
+   "title": "CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement",
+   "year": "2026",
+   "venue": "arXiv",
+   "arxiv": "2612.23841",
+   "group": "F",
+   "subject": "다지 로봇손",
+   "method": "실행 중 이진 접촉 측정을 고정해 순기구학으로 미분 가능한 접촉 목표를 만들고 손목·손가락 관절을 힘 폐쇄 쪽으로 학습 없이 보정",
+   "physics": "물리 기반 (접촉 피드백·힘 폐쇄)",
+   "relevance": "사람 손이 아님. 손·센서 배치가 달라도 재학습 불필요",
+   "status": "원문 기준",
+   "note": "arxiv.org 초록 확인 (2026-12-17) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
+  },
+  {
+   "id": "EnvDex",
+   "label": "EnvDex",
+   "title": "EnvDex: Learning Dexterous Manipulation with Environmental Contacts from One Object Trajectory and Scene Geometry",
+   "year": "2026",
+   "venue": "arXiv",
+   "arxiv": "2612.23722",
+   "group": "F",
+   "subject": "다지 로봇손",
+   "method": "물체 포즈 궤적 하나와 복원 씬 기하로 접촉 리셋 상태를 역방향 탐색해 미끄러뜨리기·피벗 후 잡기 같은 환경 접촉 조작을 RL로 학습",
+   "physics": "물리 기반 (RL)",
+   "relevance": "사람 손이 아님. 비파지 단계를 포함한 다단계 접촉 조작",
+   "status": "원문 기준",
+   "note": "arxiv.org 초록 확인 (2026-12-17) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
+  },
+  {
+   "id": "STO",
+   "label": "Smart Tangible Objects",
+   "title": "Object-Centric Tactile Sensing for Human-to-Robot Grasp Interaction",
+   "year": "2026",
+   "venue": "ROBIO 2026",
+   "arxiv": "2612.24003",
+   "group": "A",
+   "subject": "사람 손 + 촉각 피부를 입힌 일상 물체",
+   "method": "물체 표면에 직물 압저항 촉각 피부를 입혀 고해상도 압력 지도를 얻고, 물체 형상별 잡기 전략·손가락 기여·압력 분포를 사람 실험으로 분석",
+   "physics": "간접적 (접촉 압력 측정)",
+   "relevance": "가림 없이 손-물체 접촉을 물체 쪽에서 측정. 정밀 잡기는 손끝 집중, 손바닥 지지 시 분산",
+   "status": "원문 기준",
+   "note": "arxiv.org 초록 확인 (2026-12-17) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
   }
  ],
  "hoi_edges": [
@@ -9149,6 +9265,13 @@
    "rel": "cross",
    "evidence": "추정",
    "note": "사람 HOI 시연을 로봇손 물리 추적으로 옮기는 같은 과제. Toccata는 월드 모델 기울기 사용"
+  },
+  {
+   "source": "WholeDex",
+   "target": "HMH",
+   "rel": "cross",
+   "evidence": "추정",
+   "note": "둘 다 단안 사람 영상에서 휴머노이드 전신 덱스터러스 조작 참조를 만드는 같은 과제"
   }
  ],
  "hoi_groups": [
