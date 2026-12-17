@@ -5,6 +5,10 @@
 
 | 발견일 | arXiv | 제목 | 잠정 축 | 출간 상태 | 게재처 | 상태 | 메모 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 | [2612.26540](https://arxiv.org/abs/2612.26540) | EgoReal: Scaling Egocentric 3D Human Pose Estimation in the Wild | 2, B | 프리프린트 | — | 대기 | 초록 확인 · 어안 스테레오 한 쌍에서 착용자 3D 몸을 복원. 수동 주석→멀티뷰 SMPL 피팅·사람 검토 반복으로 127명·18활동 200만 샘플 의사라벨 코퍼스 구축, EgoRealMesh 모델 |
+| 2026-12-18 | [2612.25726](https://arxiv.org/abs/2612.25726) | Quorum: A Multi-Reference Benchmark for Egocentric Video Captioning | B | 프리프린트 | — | 대기 | 초록 확인 · 19개 환경 에고 영상 25시간을 주석자 10명이 독립 분할·캡션한 다중 참조 벤치(목표 수준 250시간, 손-물체 행동 수준 100시간 분량 참조). 로봇·월드 모델 학습용 자동 캡션 품질 평가. 3D 없음 |
+| 2026-12-18 | [2612.25656](https://arxiv.org/abs/2612.25656) | Comet: Growing Full-Body Motion from Egocentric Observations | 2, 1∩2 | 프리프린트 | — | 대기 | 초록 확인 · 에고 전신 복원을 생성적 동작 인페인팅으로 정식화. 카메라 기준 광선-깊이 동작 표현으로 카메라 궤적·3D 손목·2D 키포인트 등 이질 관측을 생성 중 직접 덮어쓰고 나머지를 확산으로 완성 |
+| 2026-12-18 | [2612.25410](https://arxiv.org/abs/2612.25410) | EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations | 5, 6 | 프리프린트 | — | 대기 | 초록 확인 · 공개 에고 영상의 시점을 유지한 채 시연자 팔을 리타깃 로봇 팔로 바꿔 렌더한 30.8만 에피소드로 6B 월드-행동 모델 사전학습, 시뮬레이션 반복 학습 제어로 손목·골반 명령을 보정하는 휴머노이드 이동-조작 |
 | 2026-12-17 | [2612.24835](https://arxiv.org/abs/2612.24835) | Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video | B, 1∩2 | 기술 보고서 | — | 대기 | 초록 확인 · 동결된 Cosmos 3 MoT 월드 모델을 파라미터 효율 적응해 행동 언어·양손 3D 포즈·메트릭 머리 카메라 궤적을 단안/스테레오 에고 영상에서 한 번에 예측하는 통합 주석기(16초 클립당 6.7초) |
 | 2026-12-17 | [2612.24441](https://arxiv.org/abs/2612.24441) | EgoAhead: Egocentric Human Motion Understanding with Joint Video-Motion Prediction | 6, 2 | 프리프린트 | — | 대기 | 초록 확인 · 웨어러블 포즈·IMU 입력을 더한 통합 멀티모달 모델이 동작 서술과 미래 영상·포즈 예측을 함께 학습, 사전 계산 3D 장면 특징 없이 착용자 미래 동작 서술 |
 | 2026-12-17 | [2612.24275](https://arxiv.org/abs/2612.24275) | StepGauss: Reconstructing Evolving 3D Scenes from Egocentric Videos | 1 | 프리프린트 | — | 대기 | 초록 확인 · 물체 재배치로 변하는 장면을 시간 불변 단일 배경으로 가정하던 전경-배경 분해 대신, 시간에 따라 진화하는 3D 배경을 갖는 가우시안 기반 에고 영상 장면 복원 |
