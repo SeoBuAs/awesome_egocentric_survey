@@ -6755,6 +6755,48 @@
    "venue": "",
    "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
    "scope": "범위 밖 후보 (3D 없음, 축 10)"
+  },
+  {
+   "arxiv": "2612.30000",
+   "title": "Learning World Dynamics from Deblurring Discrepancy for Hand Trajectory Prediction",
+   "found": "2026-12-22",
+   "axis_guess": "2",
+   "axis2_guess": "6",
+   "status": "대기",
+   "note": "초록 확인 · 빠른 손-물체 움직임·시점 변화로 생기는 모션 블러의 흐림-복원 특징 잔차(deblurring discrepancy)에서 월드 동역학을 학습해 에고 손 궤적 예측. 초록에서 2D/3D 궤적 여부 미명시",
+   "label": "DeblurHTP",
+   "pub": "채택",
+   "venue": "ICLR 2027",
+   "pub_evidence": "arXiv Comments: Accepted at ICLR 2027",
+   "scope": "경계 (3D 여부 미명시)"
+  },
+  {
+   "arxiv": "2612.29982",
+   "title": "Evaluating Situated Affordances in Egocentric Video",
+   "found": "2026-12-22",
+   "axis_guess": "4",
+   "axis2_guess": "10",
+   "status": "대기",
+   "note": "초록 확인 · 목표에 맞는 물체 부위 선택(정적 트랙, 3,051문항)과 지금 행동이 가능한지·이미 달성됐는지(상황 트랙)를 에고 영상 시점별로 묻는 EgoAffordance 벤치. 3D 약함",
+   "label": "EgoAffordance",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "경계 (3D 약함)"
+  },
+  {
+   "arxiv": "2612.29975",
+   "title": "FIRE: Adapting Referring Video Object Segmentation to Egocentric Videos via FIlter-REfine",
+   "found": "2026-12-22",
+   "axis_guess": "10",
+   "axis2_guess": "",
+   "status": "대기",
+   "note": "초록 확인 · 에고 영상에서 대상이 자주 사라졌다 나타나는 시간 패턴 때문에 성능이 떨어지는 RVOS를 걸러내기-다듬기로 적응. 3D 없음",
+   "label": "FIRE",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "범위 밖 후보 (3D 없음)"
   }
  ],
  "review_edges": [
@@ -9204,6 +9246,66 @@
    "relevance": "사람 손이 아님. 미관측 물체 10종 평균 79.55% 포착",
    "status": "원문 기준",
    "note": "arxiv.org 초록 확인 (2026-12-18) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
+  },
+  {
+   "id": "UniHand2Rob",
+   "label": "UniHand2Rob",
+   "title": "UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation",
+   "year": "2026",
+   "venue": "arXiv",
+   "arxiv": "2612.30212",
+   "group": "E",
+   "subject": "사람 손 → 여러 로봇손",
+   "method": "물체 운동·접촉 변화로 고정한 공유 잠재 공간에 HandVAE와 몸체별 RobotVAE를 정렬해 관절 궤적 대신 물체 중심 상호작용 표현으로 전이",
+   "physics": "운동학 (접촉 유도 잠재 정렬)",
+   "relevance": "형태가 다른 로봇손에 같은 상호작용을 옮기는 교차 몸체 전이",
+   "status": "원문 기준",
+   "note": "arxiv.org 초록 확인 (2026-12-22) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
+  },
+  {
+   "id": "TacMimic",
+   "label": "TacMimic",
+   "title": "TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control",
+   "year": "2026",
+   "venue": "arXiv",
+   "arxiv": "2612.30622",
+   "group": "E",
+   "subject": "손-물체 참조 → 로봇손",
+   "method": "국소 접촉 힘 벡터를 쓰는 촉각 인지 미분 가능 월드 모델로 접촉 전이에 민감한 물체 운동을 정확히 예측해 덱스터러스 손-물체 추적 정책을 모델 기반 RL로 학습",
+   "physics": "물리 기반 (촉각 월드 모델 기울기)",
+   "relevance": "접촉이 많은 추적에서 월드 모델 기울기 신뢰도 개선",
+   "status": "원문 기준",
+   "note": "arxiv.org 초록 확인 (2026-12-22) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
+  },
+  {
+   "id": "ContactCO",
+   "label": "Contact CO.",
+   "title": "Contact Compensates for Occlusion: Adapting Pose Trackers with Contacts",
+   "year": "2026",
+   "venue": "arXiv",
+   "arxiv": "2612.31204",
+   "group": "A",
+   "subject": "손 + 물체 (RGB-D)",
+   "method": "알려진 손 포즈의 3D 접촉점을 추가 입력 채널과 접촉 손실로 넣어 FoundationPose를 미세조정, 손에 가린 물체 6D 추적. 학습 접촉은 MoCap 데이터 기하에서 유도",
+   "physics": "간접적 (접촉 기하 제약)",
+   "relevance": "심한 가림 구간 ADD<0.1d 재현율 17.5%→34.3%",
+   "status": "원문 기준",
+   "note": "arxiv.org 초록 확인 (2026-12-22) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
+  },
+  {
+   "id": "InterHarness",
+   "label": "InterHarness",
+   "title": "InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation",
+   "year": "2026",
+   "venue": "arXiv",
+   "arxiv": "2612.29980",
+   "group": "D",
+   "subject": "휴머노이드 (자체 손)",
+   "method": "코딩 에이전트가 기술 라이브러리 위에 프로그램을 써서 로봇 자체 손의 물리 검증 잡기·희소 전신 추적기·실행 검사를 묶고 VLM 비평을 새 검사로 바꾸며 시연 없이 데이터 합성",
+   "physics": "물리 기반 (시뮬레이션 검증)",
+   "relevance": "사람 접촉을 다른 몸에 강요하는 리타게팅 대신 몸체 고유 데이터 합성",
+   "status": "원문 기준",
+   "note": "arxiv.org 초록 확인 (2026-12-22) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
   }
  ],
  "hoi_edges": [
@@ -9458,6 +9560,20 @@
    "rel": "cross",
    "evidence": "추정",
    "note": "둘 다 단안 사람 영상에서 휴머노이드 전신 덱스터러스 조작 참조를 만드는 같은 과제"
+  },
+  {
+   "source": "Toccata",
+   "target": "TacMimic",
+   "rel": "cross",
+   "evidence": "추정",
+   "note": "둘 다 미분 가능 월드 모델 기울기로 덱스터러스 손-물체 추적 정책 학습. TacMimic은 촉각 힘 추가"
+  },
+  {
+   "source": "DexS0",
+   "target": "ContactCO",
+   "rel": "cross",
+   "evidence": "추정",
+   "note": "공동 저자(Jitendra Malik·Homanga Bharadhwaj)의 동시기 손-물체 접촉 연구"
   }
  ],
  "hoi_groups": [

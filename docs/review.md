@@ -5,6 +5,9 @@
 
 | 발견일 | arXiv | 제목 | 잠정 축 | 출간 상태 | 게재처 | 상태 | 메모 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-22 | [2612.30000](https://arxiv.org/abs/2612.30000) | Learning World Dynamics from Deblurring Discrepancy for Hand Trajectory Prediction | 2, 6 | 채택 | ICLR 2027 | 대기 | 초록 확인 · 빠른 손-물체 움직임·시점 변화로 생기는 모션 블러의 흐림-복원 특징 잔차(deblurring discrepancy)에서 월드 동역학을 학습해 에고 손 궤적 예측. 초록에서 2D/3D 궤적 여부 미명시 |
+| 2026-12-22 | [2612.29982](https://arxiv.org/abs/2612.29982) | Evaluating Situated Affordances in Egocentric Video | 4, 10 | 프리프린트 | — | 대기 | 초록 확인 · 목표에 맞는 물체 부위 선택(정적 트랙, 3,051문항)과 지금 행동이 가능한지·이미 달성됐는지(상황 트랙)를 에고 영상 시점별로 묻는 EgoAffordance 벤치. 3D 약함 |
+| 2026-12-22 | [2612.29975](https://arxiv.org/abs/2612.29975) | FIRE: Adapting Referring Video Object Segmentation to Egocentric Videos via FIlter-REfine | 10 | 프리프린트 | — | 대기 | 초록 확인 · 에고 영상에서 대상이 자주 사라졌다 나타나는 시간 패턴 때문에 성능이 떨어지는 RVOS를 걸러내기-다듬기로 적응. 3D 없음 |
 | 2026-12-19 | [2612.29351](https://arxiv.org/abs/2612.29351) | EgoCraft: A Recipe for Turning Human Experience into Robot Skills | 5, B | 프리프린트 | — | 대기 | 초록 확인 · 원시 에고 녹화를 시각 시퀀스·VQA·행동 등 다차원 감독으로 바꾸는 자동 파이프라인과 에고 데이터를 로봇 기술로 옮기는 학습 레시피. 3D 약함 |
 | 2026-12-19 | [2612.28413](https://arxiv.org/abs/2612.28413) | MetHoR: Metric Hand Motion Reconstruction from Egocentric Videos | 1∩2, 2 | 프리프린트 | — | 대기 | 초록 확인 · 손이 프레임에 들고 나며 잘릴 때 생기는 깊이 편향(Box Illusion)을 두 크롭 쌍 TwinBox로 줄이고, 잘림에 따라 오차·누락을 키운 궤적으로 학습한 CaliFlow로 월드 좌표에서 보정·보간하는 에고 메트릭 손 동작 복원 |
 | 2026-12-19 | [2612.28282](https://arxiv.org/abs/2612.28282) | EgoFusion: Joint Head-Wrist Visual-Inertial Odometry in the Wild | 1, 3 | 프리프린트 | — | 대기 | 초록 확인 · 머리 장착 리그와 양 손목 카메라를 지도·마커·보정 동작 없이 정렬하는 공동 VIO. 손목 VIO가 예측한 손목·팔꿈치 움직임을 머리 카메라 관측과 맞춰 세 궤적과 시계 오프셋을 함께 추정. EgoReal과 같은 그룹 |
