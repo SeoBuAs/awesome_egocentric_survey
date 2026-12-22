@@ -3,7 +3,7 @@
 > `scripts/build.py`가 `data/hoi.csv`에서 자동 생성합니다. 직접 수정하지 마세요.
 > 에고센트릭 지형도와 별개인 번외 정리입니다. 그래프·통계·검토 대기·데일리 스캔에 포함되지 않습니다.
 
-## 정지 잡기 생성·접촉 보정 (14)
+## 정지 잡기 생성·접촉 보정 (16)
 
 | 연구 | 게재처 | arXiv | 대상 | 방식 | 물리 고려 | 관련성 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21,6 +21,8 @@
 | Object-Centric Tactile Sensing for Human-to-Robot Grasp Interaction | ROBIO 2026 | [2612.24003](https://arxiv.org/abs/2612.24003) | 사람 손 + 촉각 피부를 입힌 일상 물체 | 물체 표면에 직물 압저항 촉각 피부를 입혀 고해상도 압력 지도를 얻고, 물체 형상별 잡기 전략·손가락 기여·압력 분포를 사람 실험으로 분석 | 간접적 (접촉 압력 측정) | 가림 없이 손-물체 접촉을 물체 쪽에서 측정. 정밀 잡기는 손끝 집중, 손바닥 지지 시 분산 |
 | HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction | arXiv | [2612.27022](https://arxiv.org/abs/2612.27022) | MANO 손 (RGB 영상) | 이미지 없이 9개 데이터셋 손 궤적으로 사전학습한 궤적 월드 모델에 시각을 루프로 넣어 가림·깊이 모호성 아래 3D 손 동작 복원과 미래 궤적 예측 | 없음 (운동학 동작 prior) | 사람 시연→로봇 데이터 변환용 손 동작 복원. 손 동작 prior를 사후 보정이 아닌 루프로 사용 |
 | Contact Compensates for Occlusion: Adapting Pose Trackers with Contacts | arXiv | [2612.31204](https://arxiv.org/abs/2612.31204) | 손 + 물체 (RGB-D) | 알려진 손 포즈의 3D 접촉점을 추가 입력 채널과 접촉 손실로 넣어 FoundationPose를 미세조정, 손에 가린 물체 6D 추적. 학습 접촉은 MoCap 데이터 기하에서 유도 | 간접적 (접촉 기하 제약) | 심한 가림 구간 ADD<0.1d 재현율 17.5%→34.3% |
+| EvUBody: Resolving Kinematic Ambiguity in Event-Assisted Joint Upper-Body and Hand Reconstruction | ICLR 2027 | [2612.33069](https://arxiv.org/abs/2612.33069) | 상체 + 손 (이벤트 카메라 + RGB) | 손만 다루던 이벤트 기반 방법을 상체-손 결합 표현으로 확장해 상체 움직임이 손에 만드는 모호한 이벤트 패턴을 풀고 조작 궤적 복원 | 없음 (운동학) | 고주파 손 조작 궤적 추출. 로봇 학습용 |
+| ContAff: Measuring Interaction Responsiveness in Contact-Aligned 3D Affordance Grounding | AAAI 2027 | [2612.33503](https://arxiv.org/abs/2612.33503) | 사람-물체 상호작용 이미지 → 3D 물체 | 같은 물체의 서로 다른 접촉에 다른 3D 어포던스를 내는지(상호작용 반응성)를 재는 접촉 정렬 3D 어포던스 접지 벤치(같은 물체 쌍 331만) | 간접적 (접촉 위치 정렬) | 물체 사전만 따르는 어포던스 모델을 걸러내는 평가 |
 
 ## MANO 손 + 물리 강화학습 (4)
 
@@ -31,7 +33,7 @@
 | GraspXL: Generating Grasping Motions for Diverse Objects at Scale | ECCV 2024 | [2403.19649](https://arxiv.org/abs/2403.19649) | MANO 손 + 로봇손 | 물체 58개로 학습한 RL 정책 하나로 처음 보는 물체 50만 개 이상을 82.2% 성공률로 잡고 움직임. 손-물체 상호작용 데이터 불필요 | 물리 기반 | 가장 유력. 물체별 학습 없이 쓰거나, 공개된 50만+ 물체 생성 동작을 바로 가져다 쓸 수 있음 |
 | PiHand: Latent Hand-Object Interaction Priors for Physics-Based Policy Learning | — | [2610.31299](https://arxiv.org/abs/2610.31299) | 손 (MANO 사용 여부 미확인) | 모캡 추종 전문가 정책들을 목표 조건 VAE로 증류해 잠재 HOI prior를 만들고, 그 잠재 공간에서 잔차 탐색으로 조작 과제 해결. 단일 보상·커리큘럼 없음 | 물리 기반 | 최신(10월). 손 동작 prior를 재사용하는 방식이라 새 과제 적응이 빠를 가능성 |
 
-## 미분 가능 물리·영상→물리 보정 (8)
+## 미분 가능 물리·영상→물리 보정 (9)
 
 | 연구 | 게재처 | arXiv | 대상 | 방식 | 물리 고려 | 관련성 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -43,8 +45,9 @@
 | CodeHOI: Code with Agents for Physically Plausible 4D Hand-Object Interaction | arXiv | [2611.31976](https://arxiv.org/abs/2611.31976) | 손 + 다양한 재질 물체 | 코딩 에이전트가 물체 물성과 손 구동을 프로그램으로 작성해 물리적으로 그럴듯한 4D HOI 생성 | 물리 기반 (프로그램으로 재질별 물리 기술) | 강체 밖 재질까지 다루는 물리 HOI 생성. 빈칸 G9(변형 물체)과 연결 |
 | HARI4D: Hand-Articulation Aware 4D Reconstruction of Human-Object Interaction | arXiv | [2611.32932](https://arxiv.org/abs/2611.32932) | 전신 + 관절 손 + 물체 (단안 RGB) | 이력 인지 물체 추적기와 손 관절 인지 복원으로 손이 물체를 뚫거나 뜨지 않는 4D 사람-물체 상호작용 복원 | 간접적 (관통·떠 있음 감소) | 전신 HOI 복원에서 손을 놓치던 문제를 보완 |
 | HapTwin: Learning Articulated Object Dynamics from a Single Visuo-Haptic Hand Interaction | arXiv | [2611.41593](https://arxiv.org/abs/2611.41593) | 손 + 관절 물체 (RGB-D + 손끝 힘 센서) | 측정 힘·표면 제약 접촉·프레임별 포즈로 관절 저항 법칙을 학습, 미분 가능 롤아웃으로 포즈·영상·접촉력을 함께 맞춤 | 물리 기반 (미분 가능 롤아웃) | 자연스러운 손 상호작용 한 번으로 저항까지 재현하는 관절 물체 디지털 트윈 |
+| GEMS: Geometry-Enhanced Modeling and Sampling for HOI Video Generation | arXiv | [2612.32805](https://arxiv.org/abs/2612.32805) | 손 + 물체 (영상 생성) | RGB 잠재 예측에 명시적 기하 제약을 모델링과 샘플링 양쪽에 넣어 지속 접촉·가림 중에도 형상·관절·운동이 일관된 HOI 영상 생성 | 간접적 (기하 제약) | 물리적으로 그럴듯한 HOI 영상 생성 |
 
-## 전신 휴머노이드 + 물리 (13)
+## 전신 휴머노이드 + 물리 (15)
 
 | 연구 | 게재처 | arXiv | 대상 | 방식 | 물리 고려 | 관련성 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -61,6 +64,8 @@
 | HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction | arXiv | [2612.26246](https://arxiv.org/abs/2612.26246) | 생성 HOI → 휴머노이드 | 동결된 HOI 생성기의 재배치 동작을 SONIC 추적기로 실행할 때 생기는 관통·떠 있음·속도/위치 드리프트를 실행 단계에서 보정해 실내 이동-조작을 안정화 | 물리 기반 (전신 추적 제어) | HOI 생성기를 제로샷 기술 계획기로 쓰는 연결 문제 |
 | Extending Behavior Foundation Models for Interaction-Aware Humanoid Control | arXiv | [2612.26057](https://arxiv.org/abs/2612.26057) | 휴머노이드 전신 | 행동 파운데이션 모델 사전학습 목표를 사람-물체 상호작용까지 확장해 상호작용 인지 휴머노이드 제어를 학습 | 물리 기반 (RL 사전학습) | 보행 중심 BFM을 상호작용 과제로 확장 |
 | InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation | arXiv | [2612.29980](https://arxiv.org/abs/2612.29980) | 휴머노이드 (자체 손) | 코딩 에이전트가 기술 라이브러리 위에 프로그램을 써서 로봇 자체 손의 물리 검증 잡기·희소 전신 추적기·실행 검사를 묶고 VLM 비평을 새 검사로 바꾸며 시연 없이 데이터 합성 | 물리 기반 (시뮬레이션 검증) | 사람 접촉을 다른 몸에 강요하는 리타게팅 대신 몸체 고유 데이터 합성 |
+| CodeMotion: Agentic, Teleop-Free Humanoid Loco-Manipulation Data Generation with Human Motion Priors | arXiv | [2612.32134](https://arxiv.org/abs/2612.32134) | 사람 동작 prior → 휴머노이드 | 시드 시연이나 과제별 계획 없이 에이전트가 사람 동작 prior를 써서 휴머노이드 이동-조작 데이터를 생성, 원격조작 수준 정책 학습을 목표 | 물리 기반 (시뮬레이션) | InterHarness와 같은 에이전트 기반 휴머노이드 데이터 합성 흐름 |
+| MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation | arXiv | [2612.34555](https://arxiv.org/abs/2612.34555) | 단안 사람 영상 → 휴머노이드 | 포즈 추정·리타게팅을 하드 목표가 아닌 안내 prior로 낮추고 실행된 로봇 동작과 실제 사람의 일치를 시스템 목표로 삼아 영상→행동 사슬 전체를 폐루프로 학습 | 물리 기반 (실시간 추적 제어) | 개방 루프 오차 누적과 수 초 지연을 줄인 실시간 모방 |
 
 ## 사람 손 → 로봇손 전이 (15)
 
@@ -137,3 +142,5 @@
 | WholeDex → Human→Meta-Human→Humanoid | 개념 연결 | 추정 | 둘 다 단안 사람 영상에서 휴머노이드 전신 덱스터러스 조작 참조를 만드는 같은 과제 |
 | Toccata → TacMimic | 개념 연결 | 추정 | 둘 다 미분 가능 월드 모델 기울기로 덱스터러스 손-물체 추적 정책 학습. TacMimic은 촉각 힘 추가 |
 | Dex-S0 → Contact CO. | 개념 연결 | 추정 | 공동 저자(Jitendra Malik·Homanga Bharadhwaj)의 동시기 손-물체 접촉 연구 |
+| InterHarness → CodeMotion | 개념 연결 | 추정 | 둘 다 원격조작 없이 에이전트가 휴머노이드 이동-조작 데이터를 합성 |
+| HandLoop → EvUBody | 개념 연결 | 추정 | 둘 다 로봇 학습용 손 조작 궤적 복원. EvUBody는 이벤트 카메라와 상체 결합 |

@@ -37,3 +37,5 @@ OATH,Toccata,cross,추정,사람 HOI 시연을 로봇손 물리 추적으로 옮
 WholeDex,HMH,cross,추정,둘 다 단안 사람 영상에서 휴머노이드 전신 덱스터러스 조작 참조를 만드는 같은 과제
 Toccata,TacMimic,cross,추정,둘 다 미분 가능 월드 모델 기울기로 덱스터러스 손-물체 추적 정책 학습. TacMimic은 촉각 힘 추가
 DexS0,ContactCO,cross,추정,공동 저자(Jitendra Malik·Homanga Bharadhwaj)의 동시기 손-물체 접촉 연구
+InterHarness,CodeMotion,cross,추정,둘 다 원격조작 없이 에이전트가 휴머노이드 이동-조작 데이터를 합성
+HandLoop,EvUBody,cross,추정,둘 다 로봇 학습용 손 조작 궤적 복원. EvUBody는 이벤트 카메라와 상체 결합
