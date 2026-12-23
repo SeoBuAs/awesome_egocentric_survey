@@ -5,6 +5,10 @@
 
 | 발견일 | arXiv | 제목 | 잠정 축 | 출간 상태 | 게재처 | 상태 | 메모 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 | [2612.37754](https://arxiv.org/abs/2612.37754) | EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations | 6, 1∩2 | 프리프린트 | — | 대기 | 초록 확인 · 에고 영상·메트릭 머리 카메라 궤적·중력 정렬 전신 동작을 영상 같은 2D 맵(시야 밖 몸 포함 정준 몸 맵)으로 함께 다루는 통합 월드 모델. 생성·카메라/몸 복원·동작 조건 영상 합성을 한 모델로 수행 |
+| 2026-12-24 | [2612.37306](https://arxiv.org/abs/2612.37306) | Ego4Wrist: What the Wrist Sees from Egocentric Videos | 6, 5 | 프리프린트 | — | 대기 | 초록 확인 · 머리 장착 에고 녹화에서 복원한 장면 기하 렌더 등을 조건으로 영상 확산 모델을 적응해 사람 손목 시점 영상을 합성, 기존 에고 데이터를 로봇용 손목 시점 학습 데이터로 활용 |
+| 2026-12-24 | [2612.37032](https://arxiv.org/abs/2612.37032) | Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation | 2, B | 프리프린트 | — | 대기 | 초록 확인 · 손 포즈·표면 상호작용 장·접촉·상대 촉각 반응을 공유 손 메시에 표현하는 Ego Hand Interface와, 연속 RGB 4프레임에서 양손의 이 장들을 함께 예측하는 FeelFormer. 촉각 장갑·물체 MoCap 동기 에고 데이터로 학습, 14개 데이터셋 평가 |
+| 2026-12-24 | [2612.36132](https://arxiv.org/abs/2612.36132) | CHIME: Camera-Controllable Egocentric Interaction Generation via Dynamic Positional Warping | 6, 2 | 프리프린트 | — | 대기 | 초록 확인 · 초기 이미지·3D 손 궤적·목표 카메라 경로로 에고 상호작용 영상 생성. 장면 점의 상호작용 중 이동을 예측해 목표 시점에 투영하고 참조 토큰의 위치 인코딩을 갱신. EgoVid·EgoDex 평가 |
 | 2026-12-23 | [2612.35170](https://arxiv.org/abs/2612.35170) | EgoWhale: High-Throughput Ego2Robot Data Synthesis | 5, 8 | 프리프린트 | — | 대기 | 초록 확인 · 에고 사람 조작 데이터를 로봇 데이터로 합성하는 직렬 파이프라인을 비동기 파이프라인 병렬·GPU 가속으로 고처리량화. TATE와 같은 그룹. 시스템 공학 중심 |
 | 2026-12-23 | [2612.34795](https://arxiv.org/abs/2612.34795) | SuperStream: Incremental Superquadric Decomposition from Egocentric Videos | 1, 7 | 프리프린트 | — | 대기 | 초록 확인 · 실제 에고 RGB-D 영상의 부분 관측을 누적해 물체를 슈퍼쿼드릭 원시체로 점진 분해하는 첫 방법, 시야를 벗어난 영역 정보 유지 |
 | 2026-12-23 | [2612.32795](https://arxiv.org/abs/2612.32795) | FPV-Hands: Lens-Aware, Temporally Smooth 3D Hand Tracking for Egocentric Video | 2, B | 프리프린트 | — | 대기 | 초록 확인 · 머리 장착 핀홀·어안 카메라용 렌즈 인지 영상 기반 3D 손 포즈 추정기. 산업 작업장 영상에서 공개 방법 8종 대비 손목 떨림·큰 점프가 가장 적음. EgoSLAM-Spec과 같은 그룹 |

@@ -39,3 +39,5 @@ Toccata,TacMimic,cross,추정,둘 다 미분 가능 월드 모델 기울기로 �
 DexS0,ContactCO,cross,추정,공동 저자(Jitendra Malik·Homanga Bharadhwaj)의 동시기 손-물체 접촉 연구
 InterHarness,CodeMotion,cross,추정,둘 다 원격조작 없이 에이전트가 휴머노이드 이동-조작 데이터를 합성
 HandLoop,EvUBody,cross,추정,둘 다 로봇 학습용 손 조작 궤적 복원. EvUBody는 이벤트 카메라와 상체 결합
+StableGrasp,PBHOI,cross,추정,둘 다 영상 손-물체 복원을 물리 최적화로 보정. PB-HOI는 접촉력과 물체 형상까지 추정
+MirrorMan,RGBMimic,cross,추정,둘 다 단안 영상에서 휴머노이드 모방을 폐루프로 학습해 포즈 추정·리타게팅 오차 누적을 줄임
