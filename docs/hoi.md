@@ -70,7 +70,7 @@
 | Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video | arXiv | [2612.37691](https://arxiv.org/abs/2612.37691) | 생성 사람 영상 → 덱스터러스 휴머노이드 | 생성 시연 영상의 몸-물체·바닥 접촉 시점·위치를 표현해 3D 사람 복원·리타게팅·미분 가능 월드 모델 정책 학습을 모두 같은 접촉으로 유도 | 물리 기반 (미분 가능 월드 모델) | 생성 영상 하나로 다물체 과제 학습. 리타게팅 후 접촉 이탈 문제 해결 |
 | RGBMimic: Direct Humanoid Control from Monocular RGB Video | arXiv | [2612.37182](https://arxiv.org/abs/2612.37182) | 단안 RGB 영상 → 휴머노이드 | 영상 특징을 모터 명령으로 직접 매핑하고 미분 가능 월드 모델의 20단계 폐루프 예측으로 발 들기·착지 오차를 앞선 명령까지 역전파 | 물리 기반 (미분 가능 월드 모델) | 포즈 참조 추적 없이 영상에서 바로 제어 |
 
-## 사람 손 → 로봇손 전이 (16)
+## 사람 손 → 로봇손 전이 (17)
 
 | 연구 | 게재처 | arXiv | 대상 | 방식 | 물리 고려 | 관련성 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -90,6 +90,7 @@
 | UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation | arXiv | [2612.30212](https://arxiv.org/abs/2612.30212) | 사람 손 → 여러 로봇손 | 물체 운동·접촉 변화로 고정한 공유 잠재 공간에 HandVAE와 몸체별 RobotVAE를 정렬해 관절 궤적 대신 물체 중심 상호작용 표현으로 전이 | 운동학 (접촉 유도 잠재 정렬) | 형태가 다른 로봇손에 같은 상호작용을 옮기는 교차 몸체 전이 |
 | TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control | arXiv | [2612.30622](https://arxiv.org/abs/2612.30622) | 손-물체 참조 → 로봇손 | 국소 접촉 힘 벡터를 쓰는 촉각 인지 미분 가능 월드 모델로 접촉 전이에 민감한 물체 운동을 정확히 예측해 덱스터러스 손-물체 추적 정책을 모델 기반 RL로 학습 | 물리 기반 (촉각 월드 모델 기울기) | 접촉이 많은 추적에서 월드 모델 기울기 신뢰도 개선 |
 | Grasp2Use: Human-Guided Grasp Scoring for Reinforcement Learning in Functional Tool Manipulation | arXiv | [2612.36388](https://arxiv.org/abs/2612.36388) | 사람 잡기 참조 → 로봇손 | 사람 참조 잡기와 정렬된 접촉에 보상하고 어긋난 접촉에 벌점을 주는 잡기 점수기를 RL과 결합해 도구 용도별 기능적 잡기 학습 | 물리 기반 (RL) | 기하적으로 유효해도 사용을 막는 잡기를 걸러냄 |
+| CrossFunGrasp: Cross-Embodiment Functional Grasp Synthesis via Coordinated Optimization of Functional Contacts and Grasp Stability | arXiv | [2612.38805](https://arxiv.org/abs/2612.38805) | 사람 기능적 잡기 → 여러 로봇손 | 사람 잡기에서 조작 접촉과 지지 접촉을 분리해 기능 손가락을 기능 부위에 맞추고 손목 자세·지지 손가락을 잡기 안정성과 함께 최적화 | 물리 기반 (접촉·안정성 최적화) | 손별 학습 없이 드릴 방아쇠 같은 기능적 잡기를 다른 로봇손에 전이 |
 
 ## 로봇손 잡기 (참고) (8)
 
@@ -150,3 +151,5 @@
 | HandLoop → EvUBody | 개념 연결 | 추정 | 둘 다 로봇 학습용 손 조작 궤적 복원. EvUBody는 이벤트 카메라와 상체 결합 |
 | StableGrasp → PB-HOI | 개념 연결 | 추정 | 둘 다 영상 손-물체 복원을 물리 최적화로 보정. PB-HOI는 접촉력과 물체 형상까지 추정 |
 | MirrorMan → RGBMimic | 개념 연결 | 추정 | 둘 다 단안 영상에서 휴머노이드 모방을 폐루프로 학습해 포즈 추정·리타게팅 오차 누적을 줄임 |
+| CR-Grasp → CrossFunGrasp | 개념 연결 | 추정 | 같은 저자 그룹(Xiangyu Zhang·Aiguo Song·Zhiyuan Wu)의 로봇손 잡기 최적화 연구 |
+| Grasp2Use → CrossFunGrasp | 개념 연결 | 추정 | 둘 다 사람 참조 잡기로 도구 용도에 맞는 기능적 잡기를 만듦 |

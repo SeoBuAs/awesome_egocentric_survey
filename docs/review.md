@@ -5,6 +5,7 @@
 
 | 발견일 | arXiv | 제목 | 잠정 축 | 출간 상태 | 게재처 | 상태 | 메모 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-25 | [2612.39252](https://arxiv.org/abs/2612.39252) | Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents | 5, 6 | 프리프린트 | — | 대기 | 초록 확인 · 사람 손 포즈와 로봇별 관절 구성을 손별 트랜스포머 인코더/디코더로 공유 손 잠재 공간에 맞춰, 에고 사람 손 포즈 감독을 유지한 채 여러 덱스터러스 로봇손에 적응하는 월드-행동 모델 |
 | 2026-12-24 | [2612.37754](https://arxiv.org/abs/2612.37754) | EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations | 6, 1∩2 | 프리프린트 | — | 대기 | 초록 확인 · 에고 영상·메트릭 머리 카메라 궤적·중력 정렬 전신 동작을 영상 같은 2D 맵(시야 밖 몸 포함 정준 몸 맵)으로 함께 다루는 통합 월드 모델. 생성·카메라/몸 복원·동작 조건 영상 합성을 한 모델로 수행 |
 | 2026-12-24 | [2612.37306](https://arxiv.org/abs/2612.37306) | Ego4Wrist: What the Wrist Sees from Egocentric Videos | 6, 5 | 프리프린트 | — | 대기 | 초록 확인 · 머리 장착 에고 녹화에서 복원한 장면 기하 렌더 등을 조건으로 영상 확산 모델을 적응해 사람 손목 시점 영상을 합성, 기존 에고 데이터를 로봇용 손목 시점 학습 데이터로 활용 |
 | 2026-12-24 | [2612.37032](https://arxiv.org/abs/2612.37032) | Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation | 2, B | 프리프린트 | — | 대기 | 초록 확인 · 손 포즈·표면 상호작용 장·접촉·상대 촉각 반응을 공유 손 메시에 표현하는 Ego Hand Interface와, 연속 RGB 4프레임에서 양손의 이 장들을 함께 예측하는 FeelFormer. 촉각 장갑·물체 MoCap 동기 에고 데이터로 학습, 14개 데이터셋 평가 |

@@ -6965,6 +6965,20 @@
    "venue": "",
    "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
    "scope": "핵심"
+  },
+  {
+   "arxiv": "2612.39252",
+   "title": "Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents",
+   "found": "2026-12-25",
+   "axis_guess": "5",
+   "axis2_guess": "6",
+   "status": "대기",
+   "note": "초록 확인 · 사람 손 포즈와 로봇별 관절 구성을 손별 트랜스포머 인코더/디코더로 공유 손 잠재 공간에 맞춰, 에고 사람 손 포즈 감독을 유지한 채 여러 덱스터러스 로봇손에 적응하는 월드-행동 모델",
+   "label": "Ego2Dex",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "핵심"
   }
  ],
  "review_edges": [
@@ -9609,6 +9623,21 @@
    "relevance": "포즈 참조 추적 없이 영상에서 바로 제어",
    "status": "원문 기준",
    "note": "arxiv.org 초록 확인 (2026-12-24) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
+  },
+  {
+   "id": "CrossFunGrasp",
+   "label": "CrossFunGrasp",
+   "title": "CrossFunGrasp: Cross-Embodiment Functional Grasp Synthesis via Coordinated Optimization of Functional Contacts and Grasp Stability",
+   "year": "2026",
+   "venue": "arXiv",
+   "arxiv": "2612.38805",
+   "group": "E",
+   "subject": "사람 기능적 잡기 → 여러 로봇손",
+   "method": "사람 잡기에서 조작 접촉과 지지 접촉을 분리해 기능 손가락을 기능 부위에 맞추고 손목 자세·지지 손가락을 잡기 안정성과 함께 최적화",
+   "physics": "물리 기반 (접촉·안정성 최적화)",
+   "relevance": "손별 학습 없이 드릴 방아쇠 같은 기능적 잡기를 다른 로봇손에 전이",
+   "status": "원문 기준",
+   "note": "arxiv.org 초록 확인 (2026-12-25) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
   }
  ],
  "hoi_edges": [
@@ -9905,6 +9934,20 @@
    "rel": "cross",
    "evidence": "추정",
    "note": "둘 다 단안 영상에서 휴머노이드 모방을 폐루프로 학습해 포즈 추정·리타게팅 오차 누적을 줄임"
+  },
+  {
+   "source": "CRGrasp",
+   "target": "CrossFunGrasp",
+   "rel": "cross",
+   "evidence": "추정",
+   "note": "같은 저자 그룹(Xiangyu Zhang·Aiguo Song·Zhiyuan Wu)의 로봇손 잡기 최적화 연구"
+  },
+  {
+   "source": "Grasp2Use",
+   "target": "CrossFunGrasp",
+   "rel": "cross",
+   "evidence": "추정",
+   "note": "둘 다 사람 참조 잡기로 도구 용도에 맞는 기능적 잡기를 만듦"
   }
  ],
  "hoi_groups": [
