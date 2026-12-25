@@ -33,7 +33,7 @@
 | GraspXL: Generating Grasping Motions for Diverse Objects at Scale | ECCV 2024 | [2403.19649](https://arxiv.org/abs/2403.19649) | MANO 손 + 로봇손 | 물체 58개로 학습한 RL 정책 하나로 처음 보는 물체 50만 개 이상을 82.2% 성공률로 잡고 움직임. 손-물체 상호작용 데이터 불필요 | 물리 기반 | 가장 유력. 물체별 학습 없이 쓰거나, 공개된 50만+ 물체 생성 동작을 바로 가져다 쓸 수 있음 |
 | PiHand: Latent Hand-Object Interaction Priors for Physics-Based Policy Learning | — | [2610.31299](https://arxiv.org/abs/2610.31299) | 손 (MANO 사용 여부 미확인) | 모캡 추종 전문가 정책들을 목표 조건 VAE로 증류해 잠재 HOI prior를 만들고, 그 잠재 공간에서 잔차 탐색으로 조작 과제 해결. 단일 보상·커리큘럼 없음 | 물리 기반 | 최신(10월). 손 동작 prior를 재사용하는 방식이라 새 과제 적응이 빠를 가능성 |
 
-## 미분 가능 물리·영상→물리 보정 (10)
+## 미분 가능 물리·영상→물리 보정 (11)
 
 | 연구 | 게재처 | arXiv | 대상 | 방식 | 물리 고려 | 관련성 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -47,8 +47,9 @@
 | HapTwin: Learning Articulated Object Dynamics from a Single Visuo-Haptic Hand Interaction | arXiv | [2611.41593](https://arxiv.org/abs/2611.41593) | 손 + 관절 물체 (RGB-D + 손끝 힘 센서) | 측정 힘·표면 제약 접촉·프레임별 포즈로 관절 저항 법칙을 학습, 미분 가능 롤아웃으로 포즈·영상·접촉력을 함께 맞춤 | 물리 기반 (미분 가능 롤아웃) | 자연스러운 손 상호작용 한 번으로 저항까지 재현하는 관절 물체 디지털 트윈 |
 | GEMS: Geometry-Enhanced Modeling and Sampling for HOI Video Generation | arXiv | [2612.32805](https://arxiv.org/abs/2612.32805) | 손 + 물체 (영상 생성) | RGB 잠재 예측에 명시적 기하 제약을 모델링과 샘플링 양쪽에 넣어 지속 접촉·가림 중에도 형상·관절·운동이 일관된 HOI 영상 생성 | 간접적 (기하 제약) | 물리적으로 그럴듯한 HOI 영상 생성 |
 | Physics-based Reconstruction of Hand-Object Interaction | arXiv | [2612.35608](https://arxiv.org/abs/2612.35608) | MANO 손 + 물체 (영상) | 외형·기하·힘이 서로를 제약한다는 관점에서 3D 손 포즈·물체 형상·접촉력을 함께 추정하는 물리 기반 최적화로 영상 HOI 복원의 관통·접촉 미끄러짐·유령 힘 제거 | 물리 기반 (접촉력 최적화) | 영상 HOI 복원을 물리적으로 유효하게 보정. 로봇 정책 학습·주석용 |
+| HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction | arXiv | [2612.40471](https://arxiv.org/abs/2612.40471) | 손 + 물체 (영상·점군 생성) | 사전학습 잠재 영상 확산 모델에 점군 잠재 가지를 붙여 영상과 정준 기하를 하나의 잠재 공간에서 함께 디노이징하는 4D HOI 예측 | 간접적 (4D 기하 일관성) | 영상 생성 사전을 기하 인지 HOI 추론에 연결 |
 
-## 전신 휴머노이드 + 물리 (17)
+## 전신 휴머노이드 + 물리 (19)
 
 | 연구 | 게재처 | arXiv | 대상 | 방식 | 물리 고려 | 관련성 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -69,8 +70,10 @@
 | MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation | arXiv | [2612.34555](https://arxiv.org/abs/2612.34555) | 단안 사람 영상 → 휴머노이드 | 포즈 추정·리타게팅을 하드 목표가 아닌 안내 prior로 낮추고 실행된 로봇 동작과 실제 사람의 일치를 시스템 목표로 삼아 영상→행동 사슬 전체를 폐루프로 학습 | 물리 기반 (실시간 추적 제어) | 개방 루프 오차 누적과 수 초 지연을 줄인 실시간 모방 |
 | Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video | arXiv | [2612.37691](https://arxiv.org/abs/2612.37691) | 생성 사람 영상 → 덱스터러스 휴머노이드 | 생성 시연 영상의 몸-물체·바닥 접촉 시점·위치를 표현해 3D 사람 복원·리타게팅·미분 가능 월드 모델 정책 학습을 모두 같은 접촉으로 유도 | 물리 기반 (미분 가능 월드 모델) | 생성 영상 하나로 다물체 과제 학습. 리타게팅 후 접촉 이탈 문제 해결 |
 | RGBMimic: Direct Humanoid Control from Monocular RGB Video | arXiv | [2612.37182](https://arxiv.org/abs/2612.37182) | 단안 RGB 영상 → 휴머노이드 | 영상 특징을 모터 명령으로 직접 매핑하고 미분 가능 월드 모델의 20단계 폐루프 예측으로 발 들기·착지 오차를 앞선 명령까지 역전파 | 물리 기반 (미분 가능 월드 모델) | 포즈 참조 추적 없이 영상에서 바로 제어 |
+| YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations | arXiv | [2612.41243](https://arxiv.org/abs/2612.41243) | 사람 시연(GRAB 등) → 덱스터러스 휴머노이드 | 로봇과 움직이는 표면 사이 접촉으로 상호작용을 표현해 리타게팅·배치 일반화·물체 조건 제어의 목표로 사용 | 물리 기반 (접촉 인지 탐색·궤적 정제) | GRAB 47종 물체 탁상 재생 84.5% |
+| PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction | arXiv | [2612.41247](https://arxiv.org/abs/2612.41247) | 사람 전신-물체 동작 → 휴머노이드 | 범용 보행 추적 정책을 궤적 최적화 루프에 넣어 전신 물체 상호작용 동작의 물리 기반 리타게팅 탐색 공간을 줄임 | 물리 기반 (궤적 최적화 + 정책 prior) | 손만 또는 물체 없는 전신에 머물던 궤적 최적화를 전신 HOI로 확장 |
 
-## 사람 손 → 로봇손 전이 (17)
+## 사람 손 → 로봇손 전이 (20)
 
 | 연구 | 게재처 | arXiv | 대상 | 방식 | 물리 고려 | 관련성 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -91,6 +94,9 @@
 | TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control | arXiv | [2612.30622](https://arxiv.org/abs/2612.30622) | 손-물체 참조 → 로봇손 | 국소 접촉 힘 벡터를 쓰는 촉각 인지 미분 가능 월드 모델로 접촉 전이에 민감한 물체 운동을 정확히 예측해 덱스터러스 손-물체 추적 정책을 모델 기반 RL로 학습 | 물리 기반 (촉각 월드 모델 기울기) | 접촉이 많은 추적에서 월드 모델 기울기 신뢰도 개선 |
 | Grasp2Use: Human-Guided Grasp Scoring for Reinforcement Learning in Functional Tool Manipulation | arXiv | [2612.36388](https://arxiv.org/abs/2612.36388) | 사람 잡기 참조 → 로봇손 | 사람 참조 잡기와 정렬된 접촉에 보상하고 어긋난 접촉에 벌점을 주는 잡기 점수기를 RL과 결합해 도구 용도별 기능적 잡기 학습 | 물리 기반 (RL) | 기하적으로 유효해도 사용을 막는 잡기를 걸러냄 |
 | CrossFunGrasp: Cross-Embodiment Functional Grasp Synthesis via Coordinated Optimization of Functional Contacts and Grasp Stability | arXiv | [2612.38805](https://arxiv.org/abs/2612.38805) | 사람 기능적 잡기 → 여러 로봇손 | 사람 잡기에서 조작 접촉과 지지 접촉을 분리해 기능 손가락을 기능 부위에 맞추고 손목 자세·지지 손가락을 잡기 안정성과 함께 최적화 | 물리 기반 (접촉·안정성 최적화) | 손별 학습 없이 드릴 방아쇠 같은 기능적 잡기를 다른 로봇손에 전이 |
+| DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos | arXiv | [2612.40788](https://arxiv.org/abs/2612.40788) | 단안 영상 손-물체 추정 → 로봇손 | 접촉 전에는 손 전체 오차, 접촉 후에는 손가락 오차가 성공을 좌우한다는 관찰로 참조의 어느 부분을 언제 믿을지 결정하는 잔차 RL | 물리 기반 (잔차 RL) | 추정 오차가 남은 사람 영상 참조로도 로봇손 조작 학습 |
+| LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting? | arXiv | [2612.40583](https://arxiv.org/abs/2612.40583) | 사람 손 시연 → 로봇손 | 동역학 커리큘럼·접촉 감독 같은 복잡한 장치 대신 RL 전에 해결 가능한 두 가지 어려움을 먼저 다뤄 물리 기반 덱스터러스 리타게팅을 단순화 | 물리 기반 (RL) | ManipTrans·DexMachina 계열 장치의 필요성을 재검토 |
+| O2RFlow: Object-to-Robot Flow for Embodiment-Agnostic One-Shot Imitation from Human Video | arXiv | [2612.39984](https://arxiv.org/abs/2612.39984) | 사람 영상 물체 운동 → 로봇 | 사람 시연의 물체 흐름을 새 장면 구성에 맞게 옮기고 그 물체 운동을 만드는 로봇 표면 흐름을 예측해 몸체 무관 원샷 모방 | 운동학 (흐름 전이) | 손이 물체와 강체로 함께 움직인다는 가정 없이 물체 중심 전이 |
 
 ## 로봇손 잡기 (참고) (8)
 
@@ -153,3 +159,6 @@
 | MirrorMan → RGBMimic | 개념 연결 | 추정 | 둘 다 단안 영상에서 휴머노이드 모방을 폐루프로 학습해 포즈 추정·리타게팅 오차 누적을 줄임 |
 | CR-Grasp → CrossFunGrasp | 개념 연결 | 추정 | 같은 저자 그룹(Xiangyu Zhang·Aiguo Song·Zhiyuan Wu)의 로봇손 잡기 최적화 연구 |
 | Grasp2Use → CrossFunGrasp | 개념 연결 | 추정 | 둘 다 사람 참조 잡기로 도구 용도에 맞는 기능적 잡기를 만듦 |
+| GEMS → HOI-World | 개념 연결 | 추정 | 둘 다 영상 생성 모델에 기하를 결합해 손-물체 상호작용 영상의 물리적 일관성을 높임 |
+| ManipTrans → LeanRetarget | 개념 연결 | 추정 | LeanRetarget이 ManipTrans류 물리 리타게팅의 복잡한 학습 장치를 재검토 |
+| Keep-In-Touch → YanLing | 개념 연결 | 추정 | 둘 다 접촉을 중심 표현으로 삼아 사람 시연을 휴머노이드 기술로 옮김 |

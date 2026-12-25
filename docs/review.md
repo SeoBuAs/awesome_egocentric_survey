@@ -5,6 +5,10 @@
 
 | 발견일 | arXiv | 제목 | 잠정 축 | 출간 상태 | 게재처 | 상태 | 메모 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-26 | [2612.40848](https://arxiv.org/abs/2612.40848) | Understanding User Reliance on AI with Smart Glasses in Procedural Tasks | 10, 9 | 채택 | CHI 2027 | 대기 | 초록 확인 · 스마트 안경 AI 안내를 받는 절차 과제(버블티·선반 조립) 36명 시선 추적 연구로 과의존을 시선 전환 패턴으로 탐지. 3D 없음 |
+| 2026-12-26 | [2612.40758](https://arxiv.org/abs/2612.40758) | Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning | 5, B | 프리프린트 | — | 대기 | 초록 확인 · 에고 영상·전신·손 동작을 로봇 없이 동기 캡처하는 웨어러블 시스템으로 과제 지향 사람 데이터를 모아 사전학습과 실로봇 후학습 사이 중간 학습 단계로 사용, 동작 감독 인터페이스 3종 비교 |
+| 2026-12-26 | [2612.40520](https://arxiv.org/abs/2612.40520) | Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions | 5 | 프리프린트 | — | 대기 | 초록 확인 · 로봇 데이터로 학습한 교사 IDM이 사람 영상에 의사 행동을 달고 학생 IDM을 로봇 행동+사람 의사 행동으로 함께 학습하는 준지도 역동역학 모델. 에고 명시·3D 약함 |
+| 2026-12-26 | [2612.40092](https://arxiv.org/abs/2612.40092) | Blink: Efficient Egocentric Video Labeling for Robot Foundation Models | B, 1 | 프리프린트 | — | 대기 | 초록 확인 · 에고 조작 영상 라벨링에서 전체 시간의 74~85%를 차지하는 프레임별 SLAM을, 머리 움직임이 좁은 범위라는 점을 이용해 효율화한 머리·손 포즈 라벨링 파이프라인(백만 시간 규모 대상) |
 | 2026-12-25 | [2612.39252](https://arxiv.org/abs/2612.39252) | Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents | 5, 6 | 프리프린트 | — | 대기 | 초록 확인 · 사람 손 포즈와 로봇별 관절 구성을 손별 트랜스포머 인코더/디코더로 공유 손 잠재 공간에 맞춰, 에고 사람 손 포즈 감독을 유지한 채 여러 덱스터러스 로봇손에 적응하는 월드-행동 모델 |
 | 2026-12-24 | [2612.37754](https://arxiv.org/abs/2612.37754) | EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations | 6, 1∩2 | 프리프린트 | — | 대기 | 초록 확인 · 에고 영상·메트릭 머리 카메라 궤적·중력 정렬 전신 동작을 영상 같은 2D 맵(시야 밖 몸 포함 정준 몸 맵)으로 함께 다루는 통합 월드 모델. 생성·카메라/몸 복원·동작 조건 영상 합성을 한 모델로 수행 |
 | 2026-12-24 | [2612.37306](https://arxiv.org/abs/2612.37306) | Ego4Wrist: What the Wrist Sees from Egocentric Videos | 6, 5 | 프리프린트 | — | 대기 | 초록 확인 · 머리 장착 에고 녹화에서 복원한 장면 기하 렌더 등을 조건으로 영상 확산 모델을 적응해 사람 손목 시점 영상을 합성, 기존 에고 데이터를 로봇용 손목 시점 학습 데이터로 활용 |

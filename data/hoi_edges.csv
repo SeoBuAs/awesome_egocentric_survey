@@ -43,3 +43,6 @@ StableGrasp,PBHOI,cross,추정,둘 다 영상 손-물체 복원을 물리 최적
 MirrorMan,RGBMimic,cross,추정,둘 다 단안 영상에서 휴머노이드 모방을 폐루프로 학습해 포즈 추정·리타게팅 오차 누적을 줄임
 CRGrasp,CrossFunGrasp,cross,추정,같은 저자 그룹(Xiangyu Zhang·Aiguo Song·Zhiyuan Wu)의 로봇손 잡기 최적화 연구
 Grasp2Use,CrossFunGrasp,cross,추정,둘 다 사람 참조 잡기로 도구 용도에 맞는 기능적 잡기를 만듦
+GEMS,HOIWorld,cross,추정,둘 다 영상 생성 모델에 기하를 결합해 손-물체 상호작용 영상의 물리적 일관성을 높임
+ManipTrans,LeanRetarget,cross,추정,LeanRetarget이 ManipTrans류 물리 리타게팅의 복잡한 학습 장치를 재검토
+KIT,YanLing,cross,추정,둘 다 접촉을 중심 표현으로 삼아 사람 시연을 휴머노이드 기술로 옮김

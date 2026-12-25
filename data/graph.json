@@ -6979,6 +6979,62 @@
    "venue": "",
    "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
    "scope": "핵심"
+  },
+  {
+   "arxiv": "2612.40092",
+   "title": "Blink: Efficient Egocentric Video Labeling for Robot Foundation Models",
+   "found": "2026-12-26",
+   "axis_guess": "B",
+   "axis2_guess": "1",
+   "status": "대기",
+   "note": "초록 확인 · 에고 조작 영상 라벨링에서 전체 시간의 74~85%를 차지하는 프레임별 SLAM을, 머리 움직임이 좁은 범위라는 점을 이용해 효율화한 머리·손 포즈 라벨링 파이프라인(백만 시간 규모 대상)",
+   "label": "Blink",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "핵심"
+  },
+  {
+   "arxiv": "2612.40758",
+   "title": "Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning",
+   "found": "2026-12-26",
+   "axis_guess": "5",
+   "axis2_guess": "B",
+   "status": "대기",
+   "note": "초록 확인 · 에고 영상·전신·손 동작을 로봇 없이 동기 캡처하는 웨어러블 시스템으로 과제 지향 사람 데이터를 모아 사전학습과 실로봇 후학습 사이 중간 학습 단계로 사용, 동작 감독 인터페이스 3종 비교",
+   "label": "Hi-H2H",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "핵심"
+  },
+  {
+   "arxiv": "2612.40520",
+   "title": "Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions",
+   "found": "2026-12-26",
+   "axis_guess": "5",
+   "axis2_guess": "",
+   "status": "대기",
+   "note": "초록 확인 · 로봇 데이터로 학습한 교사 IDM이 사람 영상에 의사 행동을 달고 학생 IDM을 로봇 행동+사람 의사 행동으로 함께 학습하는 준지도 역동역학 모델. 에고 명시·3D 약함",
+   "label": "SemiSup-IDM",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "경계 (에고 명시·3D 약함)"
+  },
+  {
+   "arxiv": "2612.40848",
+   "title": "Understanding User Reliance on AI with Smart Glasses in Procedural Tasks",
+   "found": "2026-12-26",
+   "axis_guess": "10",
+   "axis2_guess": "9",
+   "status": "대기",
+   "note": "초록 확인 · 스마트 안경 AI 안내를 받는 절차 과제(버블티·선반 조립) 36명 시선 추적 연구로 과의존을 시선 전환 패턴으로 탐지. 3D 없음",
+   "label": "SmartGlass-Reliance",
+   "pub": "채택",
+   "venue": "CHI 2027",
+   "pub_evidence": "arXiv Comments: Accepted in CHI 2027",
+   "scope": "범위 밖 후보 (3D 없음, 축 10)"
   }
  ],
  "review_edges": [
@@ -9638,6 +9694,96 @@
    "relevance": "손별 학습 없이 드릴 방아쇠 같은 기능적 잡기를 다른 로봇손에 전이",
    "status": "원문 기준",
    "note": "arxiv.org 초록 확인 (2026-12-25) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
+  },
+  {
+   "id": "HOIWorld",
+   "label": "HOI-World",
+   "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+   "year": "2026",
+   "venue": "arXiv",
+   "arxiv": "2612.40471",
+   "group": "C",
+   "subject": "손 + 물체 (영상·점군 생성)",
+   "method": "사전학습 잠재 영상 확산 모델에 점군 잠재 가지를 붙여 영상과 정준 기하를 하나의 잠재 공간에서 함께 디노이징하는 4D HOI 예측",
+   "physics": "간접적 (4D 기하 일관성)",
+   "relevance": "영상 생성 사전을 기하 인지 HOI 추론에 연결",
+   "status": "원문 기준",
+   "note": "arxiv.org 초록 확인 (2026-12-26) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
+  },
+  {
+   "id": "DexTrust",
+   "label": "DexTrust",
+   "title": "DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos",
+   "year": "2026",
+   "venue": "arXiv",
+   "arxiv": "2612.40788",
+   "group": "E",
+   "subject": "단안 영상 손-물체 추정 → 로봇손",
+   "method": "접촉 전에는 손 전체 오차, 접촉 후에는 손가락 오차가 성공을 좌우한다는 관찰로 참조의 어느 부분을 언제 믿을지 결정하는 잔차 RL",
+   "physics": "물리 기반 (잔차 RL)",
+   "relevance": "추정 오차가 남은 사람 영상 참조로도 로봇손 조작 학습",
+   "status": "원문 기준",
+   "note": "arxiv.org 초록 확인 (2026-12-26) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
+  },
+  {
+   "id": "LeanRetarget",
+   "label": "LeanRetarget",
+   "title": "LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?",
+   "year": "2026",
+   "venue": "arXiv",
+   "arxiv": "2612.40583",
+   "group": "E",
+   "subject": "사람 손 시연 → 로봇손",
+   "method": "동역학 커리큘럼·접촉 감독 같은 복잡한 장치 대신 RL 전에 해결 가능한 두 가지 어려움을 먼저 다뤄 물리 기반 덱스터러스 리타게팅을 단순화",
+   "physics": "물리 기반 (RL)",
+   "relevance": "ManipTrans·DexMachina 계열 장치의 필요성을 재검토",
+   "status": "원문 기준",
+   "note": "arxiv.org 초록 확인 (2026-12-26) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
+  },
+  {
+   "id": "O2RFlow",
+   "label": "O2RFlow",
+   "title": "O2RFlow: Object-to-Robot Flow for Embodiment-Agnostic One-Shot Imitation from Human Video",
+   "year": "2026",
+   "venue": "arXiv",
+   "arxiv": "2612.39984",
+   "group": "E",
+   "subject": "사람 영상 물체 운동 → 로봇",
+   "method": "사람 시연의 물체 흐름을 새 장면 구성에 맞게 옮기고 그 물체 운동을 만드는 로봇 표면 흐름을 예측해 몸체 무관 원샷 모방",
+   "physics": "운동학 (흐름 전이)",
+   "relevance": "손이 물체와 강체로 함께 움직인다는 가정 없이 물체 중심 전이",
+   "status": "원문 기준",
+   "note": "arxiv.org 초록 확인 (2026-12-26) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
+  },
+  {
+   "id": "YanLing",
+   "label": "YanLing",
+   "title": "YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations",
+   "year": "2026",
+   "venue": "arXiv",
+   "arxiv": "2612.41243",
+   "group": "D",
+   "subject": "사람 시연(GRAB 등) → 덱스터러스 휴머노이드",
+   "method": "로봇과 움직이는 표면 사이 접촉으로 상호작용을 표현해 리타게팅·배치 일반화·물체 조건 제어의 목표로 사용",
+   "physics": "물리 기반 (접촉 인지 탐색·궤적 정제)",
+   "relevance": "GRAB 47종 물체 탁상 재생 84.5%",
+   "status": "원문 기준",
+   "note": "arxiv.org 초록 확인 (2026-12-26) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
+  },
+  {
+   "id": "PPATO",
+   "label": "PPATO",
+   "title": "PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction",
+   "year": "2026",
+   "venue": "arXiv",
+   "arxiv": "2612.41247",
+   "group": "D",
+   "subject": "사람 전신-물체 동작 → 휴머노이드",
+   "method": "범용 보행 추적 정책을 궤적 최적화 루프에 넣어 전신 물체 상호작용 동작의 물리 기반 리타게팅 탐색 공간을 줄임",
+   "physics": "물리 기반 (궤적 최적화 + 정책 prior)",
+   "relevance": "손만 또는 물체 없는 전신에 머물던 궤적 최적화를 전신 HOI로 확장",
+   "status": "원문 기준",
+   "note": "arxiv.org 초록 확인 (2026-12-26) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
   }
  ],
  "hoi_edges": [
@@ -9948,6 +10094,27 @@
    "rel": "cross",
    "evidence": "추정",
    "note": "둘 다 사람 참조 잡기로 도구 용도에 맞는 기능적 잡기를 만듦"
+  },
+  {
+   "source": "GEMS",
+   "target": "HOIWorld",
+   "rel": "cross",
+   "evidence": "추정",
+   "note": "둘 다 영상 생성 모델에 기하를 결합해 손-물체 상호작용 영상의 물리적 일관성을 높임"
+  },
+  {
+   "source": "ManipTrans",
+   "target": "LeanRetarget",
+   "rel": "cross",
+   "evidence": "추정",
+   "note": "LeanRetarget이 ManipTrans류 물리 리타게팅의 복잡한 학습 장치를 재검토"
+  },
+  {
+   "source": "KIT",
+   "target": "YanLing",
+   "rel": "cross",
+   "evidence": "추정",
+   "note": "둘 다 접촉을 중심 표현으로 삼아 사람 시연을 휴머노이드 기술로 옮김"
   }
  ],
  "hoi_groups": [
