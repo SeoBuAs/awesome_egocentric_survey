@@ -3,7 +3,7 @@
 > `scripts/build.py`가 `data/hoi.csv`에서 자동 생성합니다. 직접 수정하지 마세요.
 > 에고센트릭 지형도와 별개인 번외 정리입니다. 그래프·통계·검토 대기·데일리 스캔에 포함되지 않습니다.
 
-## 정지 잡기 생성·접촉 보정 (16)
+## 정지 잡기 생성·접촉 보정 (18)
 
 | 연구 | 게재처 | arXiv | 대상 | 방식 | 물리 고려 | 관련성 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -23,6 +23,8 @@
 | Contact Compensates for Occlusion: Adapting Pose Trackers with Contacts | arXiv | [2612.31204](https://arxiv.org/abs/2612.31204) | 손 + 물체 (RGB-D) | 알려진 손 포즈의 3D 접촉점을 추가 입력 채널과 접촉 손실로 넣어 FoundationPose를 미세조정, 손에 가린 물체 6D 추적. 학습 접촉은 MoCap 데이터 기하에서 유도 | 간접적 (접촉 기하 제약) | 심한 가림 구간 ADD<0.1d 재현율 17.5%→34.3% |
 | EvUBody: Resolving Kinematic Ambiguity in Event-Assisted Joint Upper-Body and Hand Reconstruction | ICLR 2027 | [2612.33069](https://arxiv.org/abs/2612.33069) | 상체 + 손 (이벤트 카메라 + RGB) | 손만 다루던 이벤트 기반 방법을 상체-손 결합 표현으로 확장해 상체 움직임이 손에 만드는 모호한 이벤트 패턴을 풀고 조작 궤적 복원 | 없음 (운동학) | 고주파 손 조작 궤적 추출. 로봇 학습용 |
 | ContAff: Measuring Interaction Responsiveness in Contact-Aligned 3D Affordance Grounding | AAAI 2027 | [2612.33503](https://arxiv.org/abs/2612.33503) | 사람-물체 상호작용 이미지 → 3D 물체 | 같은 물체의 서로 다른 접촉에 다른 3D 어포던스를 내는지(상호작용 반응성)를 재는 접촉 정렬 3D 어포던스 접지 벤치(같은 물체 쌍 331만) | 간접적 (접촉 위치 정렬) | 물체 사전만 따르는 어포던스 모델을 걸러내는 평가 |
+| Video Diffusion Models as Critics: Learning 3D Hand Reconstruction from Unlabeled Video | arXiv | [2612.43640](https://arxiv.org/abs/2612.43640) | MANO 손 (무라벨 영상) | 예측 손을 조건으로 받은 동결 영상 확산 모델을 위치·깊이에 민감한 미분 가능 비평가로 써서 라벨 없는 영상으로 3D 손 복원 학습 | 없음 (운동학) | 특수 캡처·수동 주석 의존을 줄이는 손 복원 학습 |
+| Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction | arXiv | [2612.44439](https://arxiv.org/abs/2612.44439) | SMPL 사람 + 물체 (단일 이미지) | 파운데이션 모델로 사람·물체를 따로 복원하고 단안 깊이로 정렬한 145만 개 야생 상호작용 잡음 라벨로 대규모 사전학습, 테스트 시 최적화 없이 HOI 복원 | 간접적 (깊이 정렬) | 실험실 데이터 한계를 대규모 잡음 감독으로 대체 |
 
 ## MANO 손 + 물리 강화학습 (4)
 
@@ -33,7 +35,7 @@
 | GraspXL: Generating Grasping Motions for Diverse Objects at Scale | ECCV 2024 | [2403.19649](https://arxiv.org/abs/2403.19649) | MANO 손 + 로봇손 | 물체 58개로 학습한 RL 정책 하나로 처음 보는 물체 50만 개 이상을 82.2% 성공률로 잡고 움직임. 손-물체 상호작용 데이터 불필요 | 물리 기반 | 가장 유력. 물체별 학습 없이 쓰거나, 공개된 50만+ 물체 생성 동작을 바로 가져다 쓸 수 있음 |
 | PiHand: Latent Hand-Object Interaction Priors for Physics-Based Policy Learning | — | [2610.31299](https://arxiv.org/abs/2610.31299) | 손 (MANO 사용 여부 미확인) | 모캡 추종 전문가 정책들을 목표 조건 VAE로 증류해 잠재 HOI prior를 만들고, 그 잠재 공간에서 잔차 탐색으로 조작 과제 해결. 단일 보상·커리큘럼 없음 | 물리 기반 | 최신(10월). 손 동작 prior를 재사용하는 방식이라 새 과제 적응이 빠를 가능성 |
 
-## 미분 가능 물리·영상→물리 보정 (11)
+## 미분 가능 물리·영상→물리 보정 (12)
 
 | 연구 | 게재처 | arXiv | 대상 | 방식 | 물리 고려 | 관련성 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -48,6 +50,7 @@
 | GEMS: Geometry-Enhanced Modeling and Sampling for HOI Video Generation | arXiv | [2612.32805](https://arxiv.org/abs/2612.32805) | 손 + 물체 (영상 생성) | RGB 잠재 예측에 명시적 기하 제약을 모델링과 샘플링 양쪽에 넣어 지속 접촉·가림 중에도 형상·관절·운동이 일관된 HOI 영상 생성 | 간접적 (기하 제약) | 물리적으로 그럴듯한 HOI 영상 생성 |
 | Physics-based Reconstruction of Hand-Object Interaction | arXiv | [2612.35608](https://arxiv.org/abs/2612.35608) | MANO 손 + 물체 (영상) | 외형·기하·힘이 서로를 제약한다는 관점에서 3D 손 포즈·물체 형상·접촉력을 함께 추정하는 물리 기반 최적화로 영상 HOI 복원의 관통·접촉 미끄러짐·유령 힘 제거 | 물리 기반 (접촉력 최적화) | 영상 HOI 복원을 물리적으로 유효하게 보정. 로봇 정책 학습·주석용 |
 | HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction | arXiv | [2612.40471](https://arxiv.org/abs/2612.40471) | 손 + 물체 (영상·점군 생성) | 사전학습 잠재 영상 확산 모델에 점군 잠재 가지를 붙여 영상과 정준 기하를 하나의 잠재 공간에서 함께 디노이징하는 4D HOI 예측 | 간접적 (4D 기하 일관성) | 영상 생성 사전을 기하 인지 HOI 추론에 연결 |
+| HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction | arXiv | [2612.42892](https://arxiv.org/abs/2612.42892) | 손 + 물체 (영상·3D 손 동작 생성) | 사전학습 영상 확산 모델 안에서 영상·3D 손 동작·조작 물체 2D 궤적의 공동 표현을 학습해 동작과 영상을 함께 생성 | 간접적 (동작-영상 정렬) | 생성 동작을 구조화된 체화 시연으로 활용 |
 
 ## 전신 휴머노이드 + 물리 (19)
 
@@ -73,7 +76,7 @@
 | YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations | arXiv | [2612.41243](https://arxiv.org/abs/2612.41243) | 사람 시연(GRAB 등) → 덱스터러스 휴머노이드 | 로봇과 움직이는 표면 사이 접촉으로 상호작용을 표현해 리타게팅·배치 일반화·물체 조건 제어의 목표로 사용 | 물리 기반 (접촉 인지 탐색·궤적 정제) | GRAB 47종 물체 탁상 재생 84.5% |
 | PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction | arXiv | [2612.41247](https://arxiv.org/abs/2612.41247) | 사람 전신-물체 동작 → 휴머노이드 | 범용 보행 추적 정책을 궤적 최적화 루프에 넣어 전신 물체 상호작용 동작의 물리 기반 리타게팅 탐색 공간을 줄임 | 물리 기반 (궤적 최적화 + 정책 prior) | 손만 또는 물체 없는 전신에 머물던 궤적 최적화를 전신 HOI로 확장 |
 
-## 사람 손 → 로봇손 전이 (20)
+## 사람 손 → 로봇손 전이 (21)
 
 | 연구 | 게재처 | arXiv | 대상 | 방식 | 물리 고려 | 관련성 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -97,6 +100,7 @@
 | DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos | arXiv | [2612.40788](https://arxiv.org/abs/2612.40788) | 단안 영상 손-물체 추정 → 로봇손 | 접촉 전에는 손 전체 오차, 접촉 후에는 손가락 오차가 성공을 좌우한다는 관찰로 참조의 어느 부분을 언제 믿을지 결정하는 잔차 RL | 물리 기반 (잔차 RL) | 추정 오차가 남은 사람 영상 참조로도 로봇손 조작 학습 |
 | LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting? | arXiv | [2612.40583](https://arxiv.org/abs/2612.40583) | 사람 손 시연 → 로봇손 | 동역학 커리큘럼·접촉 감독 같은 복잡한 장치 대신 RL 전에 해결 가능한 두 가지 어려움을 먼저 다뤄 물리 기반 덱스터러스 리타게팅을 단순화 | 물리 기반 (RL) | ManipTrans·DexMachina 계열 장치의 필요성을 재검토 |
 | O2RFlow: Object-to-Robot Flow for Embodiment-Agnostic One-Shot Imitation from Human Video | arXiv | [2612.39984](https://arxiv.org/abs/2612.39984) | 사람 영상 물체 운동 → 로봇 | 사람 시연의 물체 흐름을 새 장면 구성에 맞게 옮기고 그 물체 운동을 만드는 로봇 표면 흐름을 예측해 몸체 무관 원샷 모방 | 운동학 (흐름 전이) | 손이 물체와 강체로 함께 움직인다는 가정 없이 물체 중심 전이 |
+| Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting | arXiv | [2612.44305](https://arxiv.org/abs/2612.44305) | 조작자 손 → 로봇손 | 손끝 위치 목표만으로 모호한 자세를 관절 굴곡 범위 비율로 정의한 관절 의미 정렬로 보완하는 비지도 피드포워드 리타게팅 | 운동학 | 손가락 감싸기 같은 잡기가 다른 관절로 굽혀 실패하는 문제 해결 |
 
 ## 로봇손 잡기 (참고) (8)
 
@@ -162,3 +166,5 @@
 | GEMS → HOI-World | 개념 연결 | 추정 | 둘 다 영상 생성 모델에 기하를 결합해 손-물체 상호작용 영상의 물리적 일관성을 높임 |
 | ManipTrans → LeanRetarget | 개념 연결 | 추정 | LeanRetarget이 ManipTrans류 물리 리타게팅의 복잡한 학습 장치를 재검토 |
 | Keep-In-Touch → YanLing | 개념 연결 | 추정 | 둘 다 접촉을 중심 표현으로 삼아 사람 시연을 휴머노이드 기술로 옮김 |
+| HOI-World → HOIDirector | 개념 연결 | 추정 | 둘 다 영상 확산 모델에 3D 손/기하 표현을 붙여 손-물체 상호작용을 함께 생성 |
+| HARI4D → Crumble | 개념 연결 | 추정 | 같은 그룹(Pons-Moll)의 사람-물체 상호작용 복원 연구. Crumble은 대규모 잡음 라벨 사전학습 |

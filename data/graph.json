@@ -7035,6 +7035,76 @@
    "venue": "CHI 2027",
    "pub_evidence": "arXiv Comments: Accepted in CHI 2027",
    "scope": "범위 밖 후보 (3D 없음, 축 10)"
+  },
+  {
+   "arxiv": "2612.42818",
+   "title": "PhyStory Technical Report: Persistent Chronological Memory and Real-Time Egocentric World Modeling",
+   "found": "2026-12-30",
+   "axis_guess": "7",
+   "axis2_guess": "6",
+   "status": "대기",
+   "note": "초록 확인 · 카메라 포즈·손 골격·타임스탬프를 붙인 과거 최대 2,048프레임(약 17분)을 문맥에 두고 무엇이 일어났는지까지 기억하는 오픈소스 5B 실시간 에고 월드 모델",
+   "label": "PhyStory",
+   "pub": "기술 보고서",
+   "venue": "",
+   "pub_evidence": "arXiv Comments: Technical Report",
+   "scope": "핵심"
+  },
+  {
+   "arxiv": "2612.44071",
+   "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+   "found": "2026-12-30",
+   "axis_guess": "2",
+   "axis2_guess": "B",
+   "status": "대기",
+   "note": "초록 확인 · 에고 영상에서 압력을 예측하는 시각→촉각 모델이 손 포즈만 읽는지 진단하는 벤치(손 포즈가 거의 같은데 압력이 다른 99,374쌍 등). EgoTouch에서 손별 상수 지도도 최고 모델 겹침 점수의 66%",
+   "label": "TouchOrPose",
+   "pub": "기술 보고서",
+   "venue": "",
+   "pub_evidence": "arXiv Comments: Technical report",
+   "scope": "핵심"
+  },
+  {
+   "arxiv": "2612.44148",
+   "title": "EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid",
+   "found": "2026-12-30",
+   "axis_guess": "2",
+   "axis2_guess": "5",
+   "status": "대기",
+   "note": "초록 확인 · 에고 시각 관측을 가리지 않고 고차원 촉각을 얻는 Imprint 촉각 인터페이스·FeelHub 캡처 시스템으로 사람-휴머노이드 하드웨어 대응을 맞춘 에고 시각-촉각 인프라",
+   "label": "EgoTUI",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "핵심"
+  },
+  {
+   "arxiv": "2612.41875",
+   "title": "JoyBench 1.0: A Benchmark and Paired Egocentric Dataset for Long-Horizon Robotic Manipulation",
+   "found": "2026-12-30",
+   "axis_guess": "5",
+   "axis2_guess": "B",
+   "status": "대기",
+   "note": "초록 확인 · 20개 다단계 가정 조작 과제 시뮬레이션 벤치(FastSim)와 짝을 이루는 대규모 에고 사람 시연 데이터셋. 3D 약함",
+   "label": "JoyBench",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "경계 (3D 약함)"
+  },
+  {
+   "arxiv": "2612.41830",
+   "title": "Decoupling High-Frequency Kinematics from Open-Vocabulary Semantics for Egocentric Temporal Action Captioning",
+   "found": "2026-12-30",
+   "axis_guess": "B",
+   "axis2_guess": "",
+   "status": "대기",
+   "note": "초록 확인 · 고주파 운동학 경계 인식과 개방 어휘 의미 주석을 분리해 에고 조작 영상에 겹치지 않는 초 단위 행동 라벨을 다는 방법. 3D 없음",
+   "label": "EgoTAC",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "경계 (3D 없음)"
   }
  ],
  "review_edges": [
@@ -9784,6 +9854,66 @@
    "relevance": "손만 또는 물체 없는 전신에 머물던 궤적 최적화를 전신 HOI로 확장",
    "status": "원문 기준",
    "note": "arxiv.org 초록 확인 (2026-12-26) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
+  },
+  {
+   "id": "HOIDirector",
+   "label": "HOIDirector",
+   "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+   "year": "2026",
+   "venue": "arXiv",
+   "arxiv": "2612.42892",
+   "group": "C",
+   "subject": "손 + 물체 (영상·3D 손 동작 생성)",
+   "method": "사전학습 영상 확산 모델 안에서 영상·3D 손 동작·조작 물체 2D 궤적의 공동 표현을 학습해 동작과 영상을 함께 생성",
+   "physics": "간접적 (동작-영상 정렬)",
+   "relevance": "생성 동작을 구조화된 체화 시연으로 활용",
+   "status": "원문 기준",
+   "note": "arxiv.org 초록 확인 (2026-12-30) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
+  },
+  {
+   "id": "CriticHand",
+   "label": "CriticHand",
+   "title": "Video Diffusion Models as Critics: Learning 3D Hand Reconstruction from Unlabeled Video",
+   "year": "2026",
+   "venue": "arXiv",
+   "arxiv": "2612.43640",
+   "group": "A",
+   "subject": "MANO 손 (무라벨 영상)",
+   "method": "예측 손을 조건으로 받은 동결 영상 확산 모델을 위치·깊이에 민감한 미분 가능 비평가로 써서 라벨 없는 영상으로 3D 손 복원 학습",
+   "physics": "없음 (운동학)",
+   "relevance": "특수 캡처·수동 주석 의존을 줄이는 손 복원 학습",
+   "status": "원문 기준",
+   "note": "arxiv.org 초록 확인 (2026-12-30) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
+  },
+  {
+   "id": "Crumble",
+   "label": "Crumble",
+   "title": "Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction",
+   "year": "2026",
+   "venue": "arXiv",
+   "arxiv": "2612.44439",
+   "group": "A",
+   "subject": "SMPL 사람 + 물체 (단일 이미지)",
+   "method": "파운데이션 모델로 사람·물체를 따로 복원하고 단안 깊이로 정렬한 145만 개 야생 상호작용 잡음 라벨로 대규모 사전학습, 테스트 시 최적화 없이 HOI 복원",
+   "physics": "간접적 (깊이 정렬)",
+   "relevance": "실험실 데이터 한계를 대규모 잡음 감독으로 대체",
+   "status": "원문 기준",
+   "note": "arxiv.org 초록 확인 (2026-12-30) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
+  },
+  {
+   "id": "FingertipPosture",
+   "label": "Fingertip+Posture Retarget",
+   "title": "Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting",
+   "year": "2026",
+   "venue": "arXiv",
+   "arxiv": "2612.44305",
+   "group": "E",
+   "subject": "조작자 손 → 로봇손",
+   "method": "손끝 위치 목표만으로 모호한 자세를 관절 굴곡 범위 비율로 정의한 관절 의미 정렬로 보완하는 비지도 피드포워드 리타게팅",
+   "physics": "운동학",
+   "relevance": "손가락 감싸기 같은 잡기가 다른 관절로 굽혀 실패하는 문제 해결",
+   "status": "원문 기준",
+   "note": "arxiv.org 초록 확인 (2026-12-30) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
   }
  ],
  "hoi_edges": [
@@ -10115,6 +10245,20 @@
    "rel": "cross",
    "evidence": "추정",
    "note": "둘 다 접촉을 중심 표현으로 삼아 사람 시연을 휴머노이드 기술로 옮김"
+  },
+  {
+   "source": "HOIWorld",
+   "target": "HOIDirector",
+   "rel": "cross",
+   "evidence": "추정",
+   "note": "둘 다 영상 확산 모델에 3D 손/기하 표현을 붙여 손-물체 상호작용을 함께 생성"
+  },
+  {
+   "source": "HARI4D",
+   "target": "Crumble",
+   "rel": "cross",
+   "evidence": "추정",
+   "note": "같은 그룹(Pons-Moll)의 사람-물체 상호작용 복원 연구. Crumble은 대규모 잡음 라벨 사전학습"
   }
  ],
  "hoi_groups": [

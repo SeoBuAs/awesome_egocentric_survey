@@ -46,3 +46,5 @@ Grasp2Use,CrossFunGrasp,cross,추정,둘 다 사람 참조 잡기로 도구 용�
 GEMS,HOIWorld,cross,추정,둘 다 영상 생성 모델에 기하를 결합해 손-물체 상호작용 영상의 물리적 일관성을 높임
 ManipTrans,LeanRetarget,cross,추정,LeanRetarget이 ManipTrans류 물리 리타게팅의 복잡한 학습 장치를 재검토
 KIT,YanLing,cross,추정,둘 다 접촉을 중심 표현으로 삼아 사람 시연을 휴머노이드 기술로 옮김
+HOIWorld,HOIDirector,cross,추정,둘 다 영상 확산 모델에 3D 손/기하 표현을 붙여 손-물체 상호작용을 함께 생성
+HARI4D,Crumble,cross,추정,같은 그룹(Pons-Moll)의 사람-물체 상호작용 복원 연구. Crumble은 대규모 잡음 라벨 사전학습
