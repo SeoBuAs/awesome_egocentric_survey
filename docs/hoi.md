@@ -3,7 +3,7 @@
 > `scripts/build.py`가 `data/hoi.csv`에서 자동 생성합니다. 직접 수정하지 마세요.
 > 에고센트릭 지형도와 별개인 번외 정리입니다. 그래프·통계·검토 대기·데일리 스캔에 포함되지 않습니다.
 
-## 정지 잡기 생성·접촉 보정 (18)
+## 정지 잡기 생성·접촉 보정 (20)
 
 | 연구 | 게재처 | arXiv | 대상 | 방식 | 물리 고려 | 관련성 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -25,6 +25,8 @@
 | ContAff: Measuring Interaction Responsiveness in Contact-Aligned 3D Affordance Grounding | AAAI 2027 | [2612.33503](https://arxiv.org/abs/2612.33503) | 사람-물체 상호작용 이미지 → 3D 물체 | 같은 물체의 서로 다른 접촉에 다른 3D 어포던스를 내는지(상호작용 반응성)를 재는 접촉 정렬 3D 어포던스 접지 벤치(같은 물체 쌍 331만) | 간접적 (접촉 위치 정렬) | 물체 사전만 따르는 어포던스 모델을 걸러내는 평가 |
 | Video Diffusion Models as Critics: Learning 3D Hand Reconstruction from Unlabeled Video | arXiv | [2612.43640](https://arxiv.org/abs/2612.43640) | MANO 손 (무라벨 영상) | 예측 손을 조건으로 받은 동결 영상 확산 모델을 위치·깊이에 민감한 미분 가능 비평가로 써서 라벨 없는 영상으로 3D 손 복원 학습 | 없음 (운동학) | 특수 캡처·수동 주석 의존을 줄이는 손 복원 학습 |
 | Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction | arXiv | [2612.44439](https://arxiv.org/abs/2612.44439) | SMPL 사람 + 물체 (단일 이미지) | 파운데이션 모델로 사람·물체를 따로 복원하고 단안 깊이로 정렬한 145만 개 야생 상호작용 잡음 라벨로 대규모 사전학습, 테스트 시 최적화 없이 HOI 복원 | 간접적 (깊이 정렬) | 실험실 데이터 한계를 대규모 잡음 감독으로 대체 |
+| HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors | arXiv | [2612.45443](https://arxiv.org/abs/2612.45443) | MANO 손 (손-물체 상호작용 단안 영상) | 기하 파운데이션 모델로 입력 영상을 새 시점으로 와핑하고 적응한 영상 확산 모델로 보완해 합성한 다시점 표현에서 3D 손 동작 복원, 손 검출·크롭 불필요 | 없음 (운동학) | 물체 가림이 심한 HOI 영상의 손 복원을 생성 다시점으로 보완 |
+| HandVista: Scaling and Diversifying 3D Hand Pose Data through Rendering-Conditioned Image Generation | arXiv | [2612.46295](https://arxiv.org/abs/2612.46295) | 손 (+ 손-물체 상호작용, 합성 이미지) | 기하 보존 렌더링 조건 이미지 생성으로 손 포즈·배경·손-물체 상호작용·손 위치·카메라·몸 설정이 다양한 대규모 합성 3D 손 데이터셋 구축 | 없음 (데이터 합성) | 기존 그래픽 합성 데이터의 배경·시점 다양성 한계 보완 |
 
 ## MANO 손 + 물리 강화학습 (4)
 
@@ -168,3 +170,4 @@
 | Keep-In-Touch → YanLing | 개념 연결 | 추정 | 둘 다 접촉을 중심 표현으로 삼아 사람 시연을 휴머노이드 기술로 옮김 |
 | HOI-World → HOIDirector | 개념 연결 | 추정 | 둘 다 영상 확산 모델에 3D 손/기하 표현을 붙여 손-물체 상호작용을 함께 생성 |
 | HARI4D → Crumble | 개념 연결 | 추정 | 같은 그룹(Pons-Moll)의 사람-물체 상호작용 복원 연구. Crumble은 대규모 잡음 라벨 사전학습 |
+| CriticHand → HandCrafter | 개념 연결 | 추정 | 둘 다 영상 확산 모델의 사전 지식을 3D 손 복원에 활용 (비평가 vs 다시점 합성) |

@@ -7105,6 +7105,48 @@
    "venue": "",
    "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
    "scope": "경계 (3D 없음)"
+  },
+  {
+   "arxiv": "2612.46540",
+   "title": "CharmHand: Camera-Space Hand Reconstruction via Anatomical Region Modeling",
+   "found": "2026-12-31",
+   "axis_guess": "2",
+   "axis2_guess": "1∩2",
+   "status": "대기",
+   "note": "초록 확인 · 키포인트 대신 해부학적 손 영역을 통합 관측으로 삼아 영역 유도 트랜스포머로 손목 방향·손가락 관절을 복원하고 영역 경계 역투영으로 카메라 좌표 정렬하는 에고 단안 손 메시 복원",
+   "label": "CharmHand",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "핵심"
+  },
+  {
+   "arxiv": "2612.46920",
+   "title": "TAVOS: Task-Aware Video Object Segmentation in Egocentric Vision",
+   "found": "2026-12-31",
+   "axis_guess": "10",
+   "axis2_guess": "4",
+   "status": "대기",
+   "note": "초록 확인 · HD-EPIC 기반, 지시에 언급되지 않아도 과제상 기능적으로 관련된 물체를 분할하는 과제 인지 VOS 벤치와 기능 분류 체계. 3D 없음",
+   "label": "TAVOS",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "범위 밖 후보 (3D 없음)"
+  },
+  {
+   "arxiv": "2612.45971",
+   "title": "God-Hand: An Egocentric Hand Tracking Framework for Inaccurate Bounding-Box Labels",
+   "found": "2026-12-31",
+   "axis_guess": "2",
+   "axis2_guess": "",
+   "status": "대기",
+   "note": "초록 확인 · 수술·응급 에고 영상에서 장갑 분류기·실시간 검출·다중 객체 추적과 잡음 박스 보정으로 2D 손 추적. MICCAI 2025 Trauma THOMPSON 챌린지 손 추적 1위. 3D 없음",
+   "label": "God-Hand",
+   "pub": "채택 표기",
+   "venue": "MICCAI 2025 챌린지 1위",
+   "pub_evidence": "arXiv Comments: First place in the hand-tracking task of the MICCAI 2025 Trauma THOMPSON Challenge",
+   "scope": "범위 밖 후보 (3D 없음, 2D 추적)"
   }
  ],
  "review_edges": [
@@ -9914,6 +9956,36 @@
    "relevance": "손가락 감싸기 같은 잡기가 다른 관절로 굽혀 실패하는 문제 해결",
    "status": "원문 기준",
    "note": "arxiv.org 초록 확인 (2026-12-30) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
+  },
+  {
+   "id": "HandCrafter",
+   "label": "HandCrafter",
+   "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+   "year": "2026",
+   "venue": "arXiv",
+   "arxiv": "2612.45443",
+   "group": "A",
+   "subject": "MANO 손 (손-물체 상호작용 단안 영상)",
+   "method": "기하 파운데이션 모델로 입력 영상을 새 시점으로 와핑하고 적응한 영상 확산 모델로 보완해 합성한 다시점 표현에서 3D 손 동작 복원, 손 검출·크롭 불필요",
+   "physics": "없음 (운동학)",
+   "relevance": "물체 가림이 심한 HOI 영상의 손 복원을 생성 다시점으로 보완",
+   "status": "원문 기준",
+   "note": "arxiv.org 초록 확인 (2026-12-31) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
+  },
+  {
+   "id": "HandVista",
+   "label": "HandVista",
+   "title": "HandVista: Scaling and Diversifying 3D Hand Pose Data through Rendering-Conditioned Image Generation",
+   "year": "2026",
+   "venue": "arXiv",
+   "arxiv": "2612.46295",
+   "group": "A",
+   "subject": "손 (+ 손-물체 상호작용, 합성 이미지)",
+   "method": "기하 보존 렌더링 조건 이미지 생성으로 손 포즈·배경·손-물체 상호작용·손 위치·카메라·몸 설정이 다양한 대규모 합성 3D 손 데이터셋 구축",
+   "physics": "없음 (데이터 합성)",
+   "relevance": "기존 그래픽 합성 데이터의 배경·시점 다양성 한계 보완",
+   "status": "원문 기준",
+   "note": "arxiv.org 초록 확인 (2026-12-31) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
   }
  ],
  "hoi_edges": [
@@ -10259,6 +10331,13 @@
    "rel": "cross",
    "evidence": "추정",
    "note": "같은 그룹(Pons-Moll)의 사람-물체 상호작용 복원 연구. Crumble은 대규모 잡음 라벨 사전학습"
+  },
+  {
+   "source": "CriticHand",
+   "target": "HandCrafter",
+   "rel": "cross",
+   "evidence": "추정",
+   "note": "둘 다 영상 확산 모델의 사전 지식을 3D 손 복원에 활용 (비평가 vs 다시점 합성)"
   }
  ],
  "hoi_groups": [

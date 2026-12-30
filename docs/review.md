@@ -5,6 +5,9 @@
 
 | 발견일 | arXiv | 제목 | 잠정 축 | 출간 상태 | 게재처 | 상태 | 메모 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-31 | [2612.46920](https://arxiv.org/abs/2612.46920) | TAVOS: Task-Aware Video Object Segmentation in Egocentric Vision | 10, 4 | 프리프린트 | — | 대기 | 초록 확인 · HD-EPIC 기반, 지시에 언급되지 않아도 과제상 기능적으로 관련된 물체를 분할하는 과제 인지 VOS 벤치와 기능 분류 체계. 3D 없음 |
+| 2026-12-31 | [2612.46540](https://arxiv.org/abs/2612.46540) | CharmHand: Camera-Space Hand Reconstruction via Anatomical Region Modeling | 2, 1∩2 | 프리프린트 | — | 대기 | 초록 확인 · 키포인트 대신 해부학적 손 영역을 통합 관측으로 삼아 영역 유도 트랜스포머로 손목 방향·손가락 관절을 복원하고 영역 경계 역투영으로 카메라 좌표 정렬하는 에고 단안 손 메시 복원 |
+| 2026-12-31 | [2612.45971](https://arxiv.org/abs/2612.45971) | God-Hand: An Egocentric Hand Tracking Framework for Inaccurate Bounding-Box Labels | 2 | 채택 표기 | MICCAI 2025 챌린지 1위 | 대기 | 초록 확인 · 수술·응급 에고 영상에서 장갑 분류기·실시간 검출·다중 객체 추적과 잡음 박스 보정으로 2D 손 추적. MICCAI 2025 Trauma THOMPSON 챌린지 손 추적 1위. 3D 없음 |
 | 2026-12-30 | [2612.44148](https://arxiv.org/abs/2612.44148) | EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid | 2, 5 | 프리프린트 | — | 대기 | 초록 확인 · 에고 시각 관측을 가리지 않고 고차원 촉각을 얻는 Imprint 촉각 인터페이스·FeelHub 캡처 시스템으로 사람-휴머노이드 하드웨어 대응을 맞춘 에고 시각-촉각 인프라 |
 | 2026-12-30 | [2612.44071](https://arxiv.org/abs/2612.44071) | TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose | 2, B | 기술 보고서 | — | 대기 | 초록 확인 · 에고 영상에서 압력을 예측하는 시각→촉각 모델이 손 포즈만 읽는지 진단하는 벤치(손 포즈가 거의 같은데 압력이 다른 99,374쌍 등). EgoTouch에서 손별 상수 지도도 최고 모델 겹침 점수의 66% |
 | 2026-12-30 | [2612.42818](https://arxiv.org/abs/2612.42818) | PhyStory Technical Report: Persistent Chronological Memory and Real-Time Egocentric World Modeling | 7, 6 | 기술 보고서 | — | 대기 | 초록 확인 · 카메라 포즈·손 골격·타임스탬프를 붙인 과거 최대 2,048프레임(약 17분)을 문맥에 두고 무엇이 일어났는지까지 기억하는 오픈소스 5B 실시간 에고 월드 모델 |
