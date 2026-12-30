@@ -1,13 +1,14 @@
 ---
 name: arxiv-daily-scan
-description: 에고센트릭 비디오 × 3D 비전 분야의 최근 arXiv 논문을 훑어, 기존 지형도(data/*.csv)에 없는 논문을 축별로 보고하고 새 축이 필요한지 제안만 한다. 찾은 논문은 data/review.csv(검토 대기)에만 추가한다. "오늘 arXiv 확인", "데일리 스캔", "새 논문 보고" 또는 매일 루틴이 호출할 때 사용.
+description: 에고센트릭 비디오 × 3D 비전 분야의 최근 arXiv 논문을 훑어, 기존 지형도(data/*.csv)에 없는 논문을 축별로 보고하고 새 축이 필요한지 제안만 한다. 찾은 에고 논문은 data/review.csv(검토 대기)에, 에고 특화가 아닌 손-물체 상호작용 논문은 data/hoi.csv(번외 HOI)에 추가한다. "오늘 arXiv 확인", "데일리 스캔", "새 논문 보고" 또는 매일 루틴이 호출할 때 사용.
 ---
 
 # arXiv 데일리 스캔 (보고·제안 + 검토 대기 목록 갱신)
 
 ## 원칙
 
-- **쓰기는 `data/review.csv` 한 곳뿐.** 찾은 논문은 지형도에 배치하지 않고 검토 대기 목록에만 넣는다. `nodes.csv`·`edges.csv`·`axes.csv`·`hoi.csv`(번외, 스캔 대상 아님), `index.html`의 코드, 스킬 파일은 수정하지 않는다. 노드 추가와 축 신설은 사용자가 승인한 뒤 별도로 한다.
+- **쓰기는 `data/review.csv`와 번외 HOI(`data/hoi.csv`·`data/hoi_edges.csv`)뿐.** 에고 논문은 지형도에 배치하지 않고 검토 대기 목록에만 넣는다. 에고 특화가 아닌 손-물체 상호작용(HOI) 논문은 HOI 탭에 바로 추가한다(사용자 지시 2026-12-16, 아래 "번외 HOI 갱신"). `nodes.csv`·`edges.csv`·`axes.csv`, `index.html`의 코드, 스킬 파일은 수정하지 않는다. 노드 추가와 축 신설은 사용자가 승인한 뒤 별도로 한다.
+- `hoi.csv`·`hoi_edges.csv`의 기존 행은 고치거나 지우지 않는다.
 - `review.csv`에 이미 있는 행(상태가 보류·반영·제외인 것 포함)은 고치거나 지우지 않는다. 상태는 사용자가 정한다.
 - **확인한 것만 쓴다.** 제목·저자·arXiv ID·날짜는 검색 결과나 원문에서 본 것만 적는다. 초록을 직접 못 읽었으면 `검색 스니펫 기준`이라고 표시한다. 추측으로 ID를 만들지 않는다.
 - 결과는 한국어로 쓴다.
@@ -68,11 +69,26 @@ description: 에고센트릭 비디오 × 3D 비전 분야의 최근 arXiv 논�
 그다음:
 
 1. `python3 scripts/build.py`로 검증·빌드한다. 실패하면 행을 고쳐 다시 빌드하고, 그래도 안 되면 커밋하지 말고 보고서에 오류를 적는다.
-2. 바뀐 파일(`data/review.csv`, `data/graph.json`, `index.html`, `docs/review.md`)만 커밋한다. 메시지: `Review queue: YYYY-MM-DD 스캔 N편`.
+2. 바뀐 파일(`data/review.csv`, `data/hoi.csv`, `data/hoi_edges.csv`, `data/graph.json`, `index.html`, `docs/review.md`, `docs/hoi.md`)만 커밋한다. 메시지: `Review queue: YYYY-MM-DD 스캔 N편` (HOI를 추가했으면 ` + 번외 HOI M편`).
 3. `git push origin main`. 거절되면 `git pull --rebase origin main` 후 다시 빌드·푸시한다.
 4. 신규 후보가 0편이면 커밋하지 않는다.
 
 페이지의 **검토 대기** 탭(`index.html#review`)에 이 목록이 나타난다.
+
+## 번외 HOI 갱신
+
+에고 특화가 아닌 손-물체 상호작용 논문(사람 손 잡기·접촉 복원, 손-물체 영상 생성, 사람 손→로봇손 전이, 사람 동작→휴머노이드 등)은 `review.csv` 대신 `data/hoi.csv` 끝에 추가한다. 사람 손·사람 동작과 관계없는 순수 로봇 정책·벤치마크는 넣지 않는다.
+
+| 열 | 값 |
+| --- | --- |
+| `id` | 영문·숫자 짧은 고유 ID (기존과 중복 금지) |
+| `label` · `title` | 그래프용 짧은 이름 / 정식 제목 |
+| `year` · `venue` · `arxiv` | 예: `2026`, `arXiv` 또는 채택 학회, `2612.12345` |
+| `group` | A 정지 잡기·접촉 / B MANO+물리RL / C 미분물리·영상→물리 / D 휴머노이드 / E 사람손→로봇손 / F 로봇손 잡기 |
+| `subject` · `method` · `physics` · `relevance` | 대상, 방법 요약, 물리 사용 수준, 의의 한 줄 |
+| `status` · `note` | `원문 기준` / `arxiv.org 초록 확인 (YYYY-MM-DD) · 에고 특화 아님 → 검토 대기 대신 번외 HOI` |
+
+기존 HOI 노드와 같은 저자 그룹이거나 같은 과제를 푸는 근거가 있으면 `data/hoi_edges.csv`에 `source,target,cross,추정,메모` 행을 추가한다. 근거가 뚜렷하지 않으면 연결하지 않는다.
 
 ## 보고 형식
 
