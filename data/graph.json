@@ -7147,6 +7147,20 @@
    "venue": "MICCAI 2025 챌린지 1위",
    "pub_evidence": "arXiv Comments: First place in the hand-tracking task of the MICCAI 2025 Trauma THOMPSON Challenge",
    "scope": "범위 밖 후보 (3D 없음, 2D 추적)"
+  },
+  {
+   "arxiv": "2612.48124",
+   "title": "PHOIR: Point-Based Hand-Object Interaction Reconstruction in World Space from Egocentric Videos",
+   "found": "2027-01-01",
+   "axis_guess": "1∩2",
+   "axis2_guess": "2",
+   "status": "대기",
+   "note": "초록 확인 · 3D 복원 파운데이션 모델 위에서 손 랜드마크를 예측하고 부분 물체 점을 위상 일관 점군으로 완성, 프레임 간 점 대응으로 물체 6-DoF 포즈를 닫힌 형태로 구하고 MANO를 맞춰 단안 에고 영상의 월드 좌표 HOI 복원(무거운 테스트 시 최적화 없음)",
+   "label": "PHOIR",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "핵심"
   }
  ],
  "review_edges": [
@@ -9986,6 +10000,21 @@
    "relevance": "기존 그래픽 합성 데이터의 배경·시점 다양성 한계 보완",
    "status": "원문 기준",
    "note": "arxiv.org 초록 확인 (2026-12-31) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
+  },
+  {
+   "id": "ViMo",
+   "label": "ViMo",
+   "title": "ViMo: Visual-Motion Context for Causal 3D Hand Pose Reconstruction",
+   "year": "2026",
+   "venue": "arXiv",
+   "arxiv": "2612.48197",
+   "group": "A",
+   "subject": "MANO 손 (손-물체 상호작용 영상)",
+   "method": "현재 프레임 질의로 과거 공간 증거를 선택적으로 가져오고 운동 맥락으로 관련성을 조절하는 인과적 3D 손 포즈 복원",
+   "physics": "없음 (운동학)",
+   "relevance": "가림·손-물체 운동 아래 무분별한 시간 집계의 오보정 방지",
+   "status": "원문 기준",
+   "note": "arxiv.org 초록 확인 (2027-01-01) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
   }
  ],
  "hoi_edges": [
@@ -10338,6 +10367,13 @@
    "rel": "cross",
    "evidence": "추정",
    "note": "둘 다 영상 확산 모델의 사전 지식을 3D 손 복원에 활용 (비평가 vs 다시점 합성)"
+  },
+  {
+   "source": "HandLoop",
+   "target": "ViMo",
+   "rel": "cross",
+   "evidence": "추정",
+   "note": "둘 다 시간 맥락을 써서 가림 아래 3D 손 동작을 복원"
   }
  ],
  "hoi_groups": [

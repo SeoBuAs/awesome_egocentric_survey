@@ -3,7 +3,7 @@
 > `scripts/build.py`가 `data/hoi.csv`에서 자동 생성합니다. 직접 수정하지 마세요.
 > 에고센트릭 지형도와 별개인 번외 정리입니다. 그래프·통계·검토 대기·데일리 스캔에 포함되지 않습니다.
 
-## 정지 잡기 생성·접촉 보정 (20)
+## 정지 잡기 생성·접촉 보정 (21)
 
 | 연구 | 게재처 | arXiv | 대상 | 방식 | 물리 고려 | 관련성 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -27,6 +27,7 @@
 | Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction | arXiv | [2612.44439](https://arxiv.org/abs/2612.44439) | SMPL 사람 + 물체 (단일 이미지) | 파운데이션 모델로 사람·물체를 따로 복원하고 단안 깊이로 정렬한 145만 개 야생 상호작용 잡음 라벨로 대규모 사전학습, 테스트 시 최적화 없이 HOI 복원 | 간접적 (깊이 정렬) | 실험실 데이터 한계를 대규모 잡음 감독으로 대체 |
 | HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors | arXiv | [2612.45443](https://arxiv.org/abs/2612.45443) | MANO 손 (손-물체 상호작용 단안 영상) | 기하 파운데이션 모델로 입력 영상을 새 시점으로 와핑하고 적응한 영상 확산 모델로 보완해 합성한 다시점 표현에서 3D 손 동작 복원, 손 검출·크롭 불필요 | 없음 (운동학) | 물체 가림이 심한 HOI 영상의 손 복원을 생성 다시점으로 보완 |
 | HandVista: Scaling and Diversifying 3D Hand Pose Data through Rendering-Conditioned Image Generation | arXiv | [2612.46295](https://arxiv.org/abs/2612.46295) | 손 (+ 손-물체 상호작용, 합성 이미지) | 기하 보존 렌더링 조건 이미지 생성으로 손 포즈·배경·손-물체 상호작용·손 위치·카메라·몸 설정이 다양한 대규모 합성 3D 손 데이터셋 구축 | 없음 (데이터 합성) | 기존 그래픽 합성 데이터의 배경·시점 다양성 한계 보완 |
+| ViMo: Visual-Motion Context for Causal 3D Hand Pose Reconstruction | arXiv | [2612.48197](https://arxiv.org/abs/2612.48197) | MANO 손 (손-물체 상호작용 영상) | 현재 프레임 질의로 과거 공간 증거를 선택적으로 가져오고 운동 맥락으로 관련성을 조절하는 인과적 3D 손 포즈 복원 | 없음 (운동학) | 가림·손-물체 운동 아래 무분별한 시간 집계의 오보정 방지 |
 
 ## MANO 손 + 물리 강화학습 (4)
 
@@ -171,3 +172,4 @@
 | HOI-World → HOIDirector | 개념 연결 | 추정 | 둘 다 영상 확산 모델에 3D 손/기하 표현을 붙여 손-물체 상호작용을 함께 생성 |
 | HARI4D → Crumble | 개념 연결 | 추정 | 같은 그룹(Pons-Moll)의 사람-물체 상호작용 복원 연구. Crumble은 대규모 잡음 라벨 사전학습 |
 | CriticHand → HandCrafter | 개념 연결 | 추정 | 둘 다 영상 확산 모델의 사전 지식을 3D 손 복원에 활용 (비평가 vs 다시점 합성) |
+| HandLoop → ViMo | 개념 연결 | 추정 | 둘 다 시간 맥락을 써서 가림 아래 3D 손 동작을 복원 |
