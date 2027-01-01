@@ -79,7 +79,7 @@
 | YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations | arXiv | [2612.41243](https://arxiv.org/abs/2612.41243) | 사람 시연(GRAB 등) → 덱스터러스 휴머노이드 | 로봇과 움직이는 표면 사이 접촉으로 상호작용을 표현해 리타게팅·배치 일반화·물체 조건 제어의 목표로 사용 | 물리 기반 (접촉 인지 탐색·궤적 정제) | GRAB 47종 물체 탁상 재생 84.5% |
 | PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction | arXiv | [2612.41247](https://arxiv.org/abs/2612.41247) | 사람 전신-물체 동작 → 휴머노이드 | 범용 보행 추적 정책을 궤적 최적화 루프에 넣어 전신 물체 상호작용 동작의 물리 기반 리타게팅 탐색 공간을 줄임 | 물리 기반 (궤적 최적화 + 정책 prior) | 손만 또는 물체 없는 전신에 머물던 궤적 최적화를 전신 HOI로 확장 |
 
-## 사람 손 → 로봇손 전이 (21)
+## 사람 손 → 로봇손 전이 (22)
 
 | 연구 | 게재처 | arXiv | 대상 | 방식 | 물리 고려 | 관련성 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -104,6 +104,7 @@
 | LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting? | arXiv | [2612.40583](https://arxiv.org/abs/2612.40583) | 사람 손 시연 → 로봇손 | 동역학 커리큘럼·접촉 감독 같은 복잡한 장치 대신 RL 전에 해결 가능한 두 가지 어려움을 먼저 다뤄 물리 기반 덱스터러스 리타게팅을 단순화 | 물리 기반 (RL) | ManipTrans·DexMachina 계열 장치의 필요성을 재검토 |
 | O2RFlow: Object-to-Robot Flow for Embodiment-Agnostic One-Shot Imitation from Human Video | arXiv | [2612.39984](https://arxiv.org/abs/2612.39984) | 사람 영상 물체 운동 → 로봇 | 사람 시연의 물체 흐름을 새 장면 구성에 맞게 옮기고 그 물체 운동을 만드는 로봇 표면 흐름을 예측해 몸체 무관 원샷 모방 | 운동학 (흐름 전이) | 손이 물체와 강체로 함께 움직인다는 가정 없이 물체 중심 전이 |
 | Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting | arXiv | [2612.44305](https://arxiv.org/abs/2612.44305) | 조작자 손 → 로봇손 | 손끝 위치 목표만으로 모호한 자세를 관절 굴곡 범위 비율로 정의한 관절 의미 정렬로 보완하는 비지도 피드포워드 리타게팅 | 운동학 | 손가락 감싸기 같은 잡기가 다른 관절로 굽혀 실패하는 문제 해결 |
+| DexGenTransfer: Cross-Embodiment Dexterous Grasp Generation with Training-Free Interaction Adaptation | arXiv | [2612.49752](https://arxiv.org/abs/2612.49752) | MANO 잡기 → 여러 로봇손 | 부분 물체 점군에서 CVAE+확산 디코더로 MANO 잡기를 생성하고 의미 랜드마크 피팅과 손가락 접촉 보정으로 학습 없이 대상 로봇손에 전이 | 운동학 (접촉 보정) | 사람 손 모델을 정준 표현으로 삼은 교차 몸체 잡기. 물체 데이터셋 4종·로봇손 5종 |
 
 ## 로봇손 잡기 (참고) (8)
 
@@ -173,3 +174,4 @@
 | HARI4D → Crumble | 개념 연결 | 추정 | 같은 그룹(Pons-Moll)의 사람-물체 상호작용 복원 연구. Crumble은 대규모 잡음 라벨 사전학습 |
 | CriticHand → HandCrafter | 개념 연결 | 추정 | 둘 다 영상 확산 모델의 사전 지식을 3D 손 복원에 활용 (비평가 vs 다시점 합성) |
 | HandLoop → ViMo | 개념 연결 | 추정 | 둘 다 시간 맥락을 써서 가림 아래 3D 손 동작을 복원 |
+| CrossFunGrasp → DexGenTransfer | 개념 연결 | 추정 | 둘 다 사람 잡기를 기준으로 여러 로봇손에 잡기를 학습 없이 전이 |

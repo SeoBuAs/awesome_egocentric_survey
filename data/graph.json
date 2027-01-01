@@ -7161,6 +7161,20 @@
    "venue": "",
    "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
    "scope": "핵심"
+  },
+  {
+   "arxiv": "2612.49221",
+   "title": "SHaRe: Stereo 3D Hand Reconstruction from Egocentric Videos in the Wild",
+   "found": "2027-01-02",
+   "axis_guess": "1∩2",
+   "axis2_guess": "2",
+   "status": "대기",
+   "note": "초록 확인 · 정합기 특화 스테레오 특징 대신 명시적 메트릭 깊이 지도·전체 프레임 맥락·불확실도 게이트 손목 융합으로 스테레오/단안 에고 영상에서 온라인 메트릭 3D 손 복원, 깊이 추정기 교체 시 재학습 불필요, 양안 표면 정제",
+   "label": "SHaRe",
+   "pub": "프리프린트",
+   "venue": "",
+   "pub_evidence": "arxiv.org/abs 확인, 학회 표기 없음",
+   "scope": "핵심"
   }
  ],
  "review_edges": [
@@ -10015,6 +10029,21 @@
    "relevance": "가림·손-물체 운동 아래 무분별한 시간 집계의 오보정 방지",
    "status": "원문 기준",
    "note": "arxiv.org 초록 확인 (2027-01-01) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
+  },
+  {
+   "id": "DexGenTransfer",
+   "label": "DexGenTransfer",
+   "title": "DexGenTransfer: Cross-Embodiment Dexterous Grasp Generation with Training-Free Interaction Adaptation",
+   "year": "2026",
+   "venue": "arXiv",
+   "arxiv": "2612.49752",
+   "group": "E",
+   "subject": "MANO 잡기 → 여러 로봇손",
+   "method": "부분 물체 점군에서 CVAE+확산 디코더로 MANO 잡기를 생성하고 의미 랜드마크 피팅과 손가락 접촉 보정으로 학습 없이 대상 로봇손에 전이",
+   "physics": "운동학 (접촉 보정)",
+   "relevance": "사람 손 모델을 정준 표현으로 삼은 교차 몸체 잡기. 물체 데이터셋 4종·로봇손 5종",
+   "status": "원문 기준",
+   "note": "arxiv.org 초록 확인 (2027-01-02) · 에고 특화 아님 → 검토 대기 대신 번외 HOI"
   }
  ],
  "hoi_edges": [
@@ -10374,6 +10403,13 @@
    "rel": "cross",
    "evidence": "추정",
    "note": "둘 다 시간 맥락을 써서 가림 아래 3D 손 동작을 복원"
+  },
+  {
+   "source": "CrossFunGrasp",
+   "target": "DexGenTransfer",
+   "rel": "cross",
+   "evidence": "추정",
+   "note": "둘 다 사람 잡기를 기준으로 여러 로봇손에 잡기를 학습 없이 전이"
   }
  ],
  "hoi_groups": [

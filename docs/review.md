@@ -5,6 +5,7 @@
 
 | 발견일 | arXiv | 제목 | 잠정 축 | 출간 상태 | 게재처 | 상태 | 메모 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2027-01-02 | [2612.49221](https://arxiv.org/abs/2612.49221) | SHaRe: Stereo 3D Hand Reconstruction from Egocentric Videos in the Wild | 1∩2, 2 | 프리프린트 | — | 대기 | 초록 확인 · 정합기 특화 스테레오 특징 대신 명시적 메트릭 깊이 지도·전체 프레임 맥락·불확실도 게이트 손목 융합으로 스테레오/단안 에고 영상에서 온라인 메트릭 3D 손 복원, 깊이 추정기 교체 시 재학습 불필요, 양안 표면 정제 |
 | 2027-01-01 | [2612.48124](https://arxiv.org/abs/2612.48124) | PHOIR: Point-Based Hand-Object Interaction Reconstruction in World Space from Egocentric Videos | 1∩2, 2 | 프리프린트 | — | 대기 | 초록 확인 · 3D 복원 파운데이션 모델 위에서 손 랜드마크를 예측하고 부분 물체 점을 위상 일관 점군으로 완성, 프레임 간 점 대응으로 물체 6-DoF 포즈를 닫힌 형태로 구하고 MANO를 맞춰 단안 에고 영상의 월드 좌표 HOI 복원(무거운 테스트 시 최적화 없음) |
 | 2026-12-31 | [2612.46920](https://arxiv.org/abs/2612.46920) | TAVOS: Task-Aware Video Object Segmentation in Egocentric Vision | 10, 4 | 프리프린트 | — | 대기 | 초록 확인 · HD-EPIC 기반, 지시에 언급되지 않아도 과제상 기능적으로 관련된 물체를 분할하는 과제 인지 VOS 벤치와 기능 분류 체계. 3D 없음 |
 | 2026-12-31 | [2612.46540](https://arxiv.org/abs/2612.46540) | CharmHand: Camera-Space Hand Reconstruction via Anatomical Region Modeling | 2, 1∩2 | 프리프린트 | — | 대기 | 초록 확인 · 키포인트 대신 해부학적 손 영역을 통합 관측으로 삼아 영역 유도 트랜스포머로 손목 방향·손가락 관절을 복원하고 영역 경계 역투영으로 카메라 좌표 정렬하는 에고 단안 손 메시 복원 |

@@ -50,3 +50,4 @@ HOIWorld,HOIDirector,cross,추정,둘 다 영상 확산 모델에 3D 손/기하 
 HARI4D,Crumble,cross,추정,같은 그룹(Pons-Moll)의 사람-물체 상호작용 복원 연구. Crumble은 대규모 잡음 라벨 사전학습
 CriticHand,HandCrafter,cross,추정,둘 다 영상 확산 모델의 사전 지식을 3D 손 복원에 활용 (비평가 vs 다시점 합성)
 HandLoop,ViMo,cross,추정,둘 다 시간 맥락을 써서 가림 아래 3D 손 동작을 복원
+CrossFunGrasp,DexGenTransfer,cross,추정,둘 다 사람 잡기를 기준으로 여러 로봇손에 잡기를 학습 없이 전이
